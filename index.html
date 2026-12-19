@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MS Yogi Studio — Luxury Photography &amp; Cinematography Portfolio</title>
+    <meta
+      name="description"
+      content="MS Yogi Studio is a luxury Indian photography and cinematography studio crafting timeless Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema stories."
+    />
+    <meta
+      property="og:title"
+      content="MS Yogi Studio — Luxury Photography &amp; Cinematography Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Every frame has a story. Explore Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema photography by MS Yogi Studio."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('yowaa-theme');
+          var theme = saved;
+          if (!theme) {
+            theme =
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          }
+          document.documentElement.classList.remove('dark', 'light');
+          document.documentElement.classList.add(theme);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
