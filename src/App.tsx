@@ -33,7 +33,7 @@ function ScrollToTop() {
 function PageLoader() {
   return (
     <div className="min-h-[60vh] flex items-center justify-center bg-[var(--bg-primary)]">
-      <span className="text-[11px] uppercase tracking-[0.28em] text-[var(--accent)]">
+      <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-gold-metallic">
         Loading Frame…
       </span>
     </div>

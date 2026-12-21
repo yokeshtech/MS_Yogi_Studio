@@ -46,10 +46,10 @@ export function SignatureMomentsSection() {
                 </Tilt3D>
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end justify-between">
                   <div>
-                    <span className="text-[10px] uppercase tracking-[0.24em] text-[#C8A97E] block mb-0.5">
+                    <span className="font-lemon text-[9px] uppercase tracking-[0.2em] text-[#E4C388] block mb-1">
                       Signature Moment
                     </span>
-                    <span className="font-editorial text-xl sm:text-2xl text-[#F4EFE6]">
+                    <span className="font-editorial text-xl sm:text-2xl text-[#F7F1E7]">
                       {moment.label}
                     </span>
                   </div>

@@ -101,21 +101,21 @@ export function CinemaShowcaseSection() {
                 >
                   <Play className="w-7 h-7 sm:w-8 sm:h-8 ml-1" />
                 </button>
-                <span className="mt-5 text-[11px] uppercase tracking-[0.3em] text-[#C8A97E]">
+                <span className="mt-5 font-lemon text-[10px] uppercase tracking-[0.24em] brand-gold-text">
                   Cinema Showreel Preview · 06 Cinema
                 </span>
-                <h3 className="mt-2 font-editorial text-3xl sm:text-5xl text-[#F4EFE6]">
+                <h3 className="mt-2 font-editorial text-3xl sm:text-5xl brand-ivory-text">
                   Golden Hour &amp; Sacred Vows
                 </h3>
               </div>
 
               {/* Bottom Metadata */}
-              <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8 flex flex-wrap items-center justify-between gap-4 text-xs uppercase tracking-[0.22em] text-[#D5CEC2]">
+              <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8 flex flex-wrap items-center justify-between gap-4 font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[#CFC5B4]">
                 <span className="inline-flex items-center gap-2">
-                  <Film className="w-4 h-4 text-[#C8A97E]" />
+                  <Film className="w-4 h-4 text-[#D4B17A]" />
                   <span>Wedding Films · Pre-Wedding · Brand Motion</span>
                 </span>
-                <span className="text-[#C8A97E]">Click to Watch Preview</span>
+                <span className="text-[#E4C388]">Click to Watch Preview</span>
               </div>
             </div>
           </Tilt3D>
@@ -142,10 +142,10 @@ export function CinemaShowcaseSection() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="space-y-0.5">
-                <span className="text-[10px] uppercase tracking-[0.28em] text-[#C8A97E] block">
+                <span className="font-lemon text-[9.5px] uppercase tracking-[0.22em] text-[#E4C388] block">
                   MS Yogi Studio · Cinema Motion Preview
                 </span>
-                <h4 className="font-editorial text-xl sm:text-2xl">
+                <h4 className="font-editorial text-xl sm:text-2xl brand-ivory-text">
                   {currentChapter.title}
                 </h4>
               </div>
@@ -155,7 +155,7 @@ export function CinemaShowcaseSection() {
                   type="button"
                   onClick={() => setIsPlaying((p) => !p)}
                   aria-label={isPlaying ? 'Pause reel' : 'Play reel'}
-                  className="inline-flex items-center gap-2 px-4 py-2 border border-white/20 text-[11px] uppercase tracking-[0.2em] hover:border-[#C8A97E] hover:text-[#C8A97E] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2 border border-white/20 font-lemon text-[9.5px] uppercase tracking-[0.16em] hover:border-[#D4B17A] hover:text-[#EBD2A8] transition-colors cursor-pointer"
                 >
                   {isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
                   <span>{isPlaying ? 'Pause' : 'Play'}</span>
@@ -194,14 +194,14 @@ export function CinemaShowcaseSection() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />
                   <div className="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                     <div>
-                      <span className="text-[10px] uppercase tracking-[0.26em] text-[#C8A97E] block mb-1">
+                      <span className="font-lemon text-[9.5px] uppercase tracking-[0.22em] text-[#E4C388] block mb-1">
                         {currentChapter.category}
                       </span>
                       <p className="text-sm sm:text-base text-[#E4DDD2] font-light max-w-xl">
                         {currentChapter.caption}
                       </p>
                     </div>
-                    <span className="text-[11px] uppercase tracking-[0.22em] text-[#B5ADA0]">
+                    <span className="font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[#CFC5B4]">
                       Chapter 0{chapterIdx + 1} / 0{REEL_CHAPTERS.length}
                     </span>
                   </div>
@@ -227,7 +227,7 @@ export function CinemaShowcaseSection() {
                         : 'border-white/15 hover:border-white/35'
                     }`}
                   >
-                    <span className="text-[10px] uppercase tracking-[0.2em] text-[#C8A97E] block">
+                    <span className="font-lemon text-[9px] uppercase tracking-[0.2em] text-[#E4C388] block">
                       0{idx + 1} · {chap.category}
                     </span>
                     <span className="font-editorial text-base text-[#F4EFE6] line-clamp-1">

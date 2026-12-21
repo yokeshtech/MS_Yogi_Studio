@@ -130,12 +130,12 @@ export function SectionHeading({
   return (
     <EditorialReveal className={`flex flex-col max-w-4xl ${alignment} ${className}`}>
       <div className="flex items-center gap-3 mb-4">
-        <span className="h-[1px] w-7 bg-[var(--accent)]" aria-hidden="true" />
-        <span className="text-[11px] sm:text-xs uppercase tracking-[0.28em] font-medium text-[var(--accent)]">
+        <span className="h-[1px] w-7 bg-[var(--accent-text)]" aria-hidden="true" />
+        <span className="font-lemon text-[10px] sm:text-[10.5px] uppercase tracking-[0.24em] font-medium text-gold-metallic">
           {eyebrow}
         </span>
       </div>
-      <h2 className="font-editorial text-3xl sm:text-5xl lg:text-[3.5rem] font-normal leading-[1.08] tracking-[-0.015em] text-[var(--text-primary)]">
+      <h2 className="font-editorial text-3xl sm:text-5xl lg:text-[3.5rem] font-normal leading-[1.08] tracking-[-0.015em] text-heading-premium pr-1">
         {title}
       </h2>
       {subtitle && (

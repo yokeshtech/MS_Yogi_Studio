@@ -27,12 +27,12 @@ export function ContactSection() {
                 rel="noreferrer"
                 className="flex items-center gap-4 p-4 border border-[var(--border-subtle)] hover:border-[var(--accent)] transition-colors group"
               >
-                <MessageCircle className="w-5 h-5 text-[var(--accent)] shrink-0" />
+                <MessageCircle className="w-5 h-5 text-[var(--accent-text)] shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)] block">
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[var(--text-muted)] block">
                     WhatsApp Direct
                   </span>
-                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent-text)] transition-colors">
                     {STUDIO_INFO.whatsappDisplay}
                   </span>
                 </div>
@@ -42,12 +42,12 @@ export function ContactSection() {
                 href={`mailto:${STUDIO_INFO.email}`}
                 className="flex items-center gap-4 p-4 border border-[var(--border-subtle)] hover:border-[var(--accent)] transition-colors group"
               >
-                <Mail className="w-5 h-5 text-[var(--accent)] shrink-0" />
+                <Mail className="w-5 h-5 text-[var(--accent-text)] shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)] block">
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[var(--text-muted)] block">
                     Studio Email
                   </span>
-                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent-text)] transition-colors">
                     {STUDIO_INFO.email}
                   </span>
                 </div>
@@ -59,21 +59,21 @@ export function ContactSection() {
                 rel="noreferrer"
                 className="flex items-center gap-4 p-4 border border-[var(--border-subtle)] hover:border-[var(--accent)] transition-colors group"
               >
-                <InstagramIcon className="w-5 h-5 text-[var(--accent)] shrink-0" />
+                <InstagramIcon className="w-5 h-5 text-[var(--accent-text)] shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)] block">
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[var(--text-muted)] block">
                     Instagram
                   </span>
-                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent)] transition-colors">
+                  <span className="text-sm text-[var(--text-primary)] group-hover:text-[var(--accent-text)] transition-colors">
                     {STUDIO_INFO.instagramHandle}
                   </span>
                 </div>
               </a>
 
               <div className="flex items-center gap-4 p-4 border border-[var(--border-subtle)]">
-                <MapPin className="w-5 h-5 text-[var(--accent)] shrink-0" />
+                <MapPin className="w-5 h-5 text-[var(--accent-text)] shrink-0" />
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)] block">
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[var(--text-muted)] block">
                     Studio Location
                   </span>
                   <span className="text-sm text-[var(--text-secondary)]">

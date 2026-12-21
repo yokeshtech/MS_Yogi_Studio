@@ -173,12 +173,12 @@ export function EnquiryForm({
       <motion.div
         {...rowMotion(0)}
         style={{ transformStyle: 'preserve-3d' }}
-        className="grid sm:grid-cols-2 gap-6"
+        className="relative z-10 grid sm:grid-cols-2 gap-6"
       >
         <div className="enquiry-field-3d">
           <label
             htmlFor={`${idPrefix}-name`}
-            className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+            className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
           >
             Name *
           </label>
@@ -204,7 +204,7 @@ export function EnquiryForm({
         <div className="enquiry-field-3d">
           <label
             htmlFor={`${idPrefix}-email`}
-            className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+            className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
           >
             Email (Optional)
           </label>
@@ -230,12 +230,12 @@ export function EnquiryForm({
       <motion.div
         {...rowMotion(1)}
         style={{ transformStyle: 'preserve-3d' }}
-        className="grid sm:grid-cols-2 gap-6"
+        className="relative z-10 grid sm:grid-cols-2 gap-6"
       >
         <div className="enquiry-field-3d">
           <label
             htmlFor={`${idPrefix}-phone`}
-            className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+            className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
           >
             Phone *
           </label>
@@ -260,7 +260,7 @@ export function EnquiryForm({
         <div className="enquiry-field-3d">
           <label
             htmlFor={`${idPrefix}-service`}
-            className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+            className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
           >
             Required Service *
           </label>
@@ -294,11 +294,11 @@ export function EnquiryForm({
       <motion.div
         {...rowMotion(2)}
         style={{ transformStyle: 'preserve-3d' }}
-        className={`enquiry-field-3d relative ${isCalendarOpen ? 'z-30' : ''}`}
+        className={`enquiry-field-3d relative ${isCalendarOpen ? 'z-30' : 'z-10'}`}
       >
         <label
           htmlFor={`${idPrefix}-date`}
-          className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+          className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
         >
           Event / Project Date *
         </label>
@@ -321,11 +321,11 @@ export function EnquiryForm({
       <motion.div
         {...rowMotion(3)}
         style={{ transformStyle: 'preserve-3d' }}
-        className="enquiry-field-3d"
+        className="enquiry-field-3d relative z-10"
       >
         <label
           htmlFor={`${idPrefix}-message`}
-          className="block text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] mb-2 transition-colors"
+          className="block font-lemon text-[9.5px] uppercase tracking-[0.18em] text-[var(--text-secondary)] mb-2 transition-colors"
         >
           Message (Optional)
         </label>
@@ -339,10 +339,10 @@ export function EnquiryForm({
         />
       </motion.div>
 
-      <motion.div {...rowMotion(4)} style={{ transformStyle: 'preserve-3d' }}>
+      <motion.div {...rowMotion(4)} style={{ transformStyle: 'preserve-3d' }} className="relative z-10">
         <button
           type="submit"
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 text-[11px] uppercase tracking-[0.24em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
         >
           <MessageCircle className="w-4 h-4" />
           <span>Send via WhatsApp</span>
@@ -352,7 +352,7 @@ export function EnquiryForm({
       {submitState === 'validated-handoff' && (
         <div
           role="status"
-          className="p-5 border border-[var(--border-strong)] bg-[var(--bg-primary)] space-y-3"
+          className="relative z-10 p-5 border border-[var(--border-strong)] bg-[var(--bg-primary)] space-y-3"
         >
           <div className="flex items-start gap-3">
             <CheckCircle2 className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" />
@@ -371,14 +371,14 @@ export function EnquiryForm({
               href={whatsappHref}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-[11px] uppercase tracking-[0.2em] bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 font-lemon text-[9.5px] uppercase tracking-[0.16em] bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors"
             >
               <MessageCircle className="w-4 h-4" />
               <span>Send via WhatsApp</span>
             </a>
             <a
               href={mailtoHref}
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-[11px] uppercase tracking-[0.2em] border border-[var(--border-strong)] text-[var(--text-primary)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 font-lemon text-[9.5px] uppercase tracking-[0.16em] border border-[var(--border-strong)] text-[var(--text-primary)] hover:border-[var(--accent)] hover:text-[var(--accent-text)] transition-colors"
             >
               <Mail className="w-4 h-4" />
               <span>Open Email Client</span>

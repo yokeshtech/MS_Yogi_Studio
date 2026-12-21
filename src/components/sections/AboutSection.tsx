@@ -69,7 +69,7 @@ export function AboutSection() {
             <EditorialReveal delay={0.18}>
               <div className="grid sm:grid-cols-2 gap-6 pt-6 border-t border-[var(--border-subtle)]">
                 <div className="space-y-2">
-                  <h3 className="text-[11px] uppercase tracking-[0.24em] text-[var(--accent)] font-medium">
+                  <h3 className="font-lemon text-[10px] uppercase tracking-[0.2em] text-gold-metallic font-medium">
                     Photography Philosophy
                   </h3>
                   <p className="text-sm text-[var(--text-secondary)] font-light leading-relaxed">
@@ -78,7 +78,7 @@ export function AboutSection() {
                   </p>
                 </div>
                 <div className="space-y-2">
-                  <h3 className="text-[11px] uppercase tracking-[0.24em] text-[var(--accent)] font-medium">
+                  <h3 className="font-lemon text-[10px] uppercase tracking-[0.2em] text-gold-metallic font-medium">
                     Creative Approach
                   </h3>
                   <p className="text-sm text-[var(--text-secondary)] font-light leading-relaxed">

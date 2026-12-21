@@ -20,7 +20,7 @@ export function FeaturedProjectsSection() {
           <EditorialReveal>
             <Link
               to="/portfolio"
-              className="inline-flex items-center gap-3 px-7 py-4 text-[11px] uppercase tracking-[0.24em] font-medium border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all"
+              className="inline-flex items-center gap-3 px-7 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all"
             >
               <span>Explore All Projects</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -53,14 +53,14 @@ export function FeaturedProjectsSection() {
                       </Tilt3D>
                       <div className="p-6 sm:p-10 grid md:grid-cols-12 gap-6 items-center">
                         <div className="md:col-span-8 space-y-2.5">
-                          <div className="flex flex-wrap items-center gap-4 text-[11px] uppercase tracking-[0.24em] text-[var(--accent)]">
+                          <div className="flex flex-wrap items-center gap-4 font-lemon text-[10px] uppercase tracking-[0.2em] text-gold-metallic">
                             <span>{project.categoryLabel}</span>
                             <span className="inline-flex items-center gap-1.5 text-[var(--text-muted)]">
-                              <MapPin className="w-3.5 h-3.5 text-[var(--accent)]" />
+                              <MapPin className="w-3.5 h-3.5 text-[var(--accent-text)]" />
                               {project.location}
                             </span>
                           </div>
-                          <h3 className="font-editorial text-3xl sm:text-4xl text-[var(--text-primary)]">
+                          <h3 className="font-editorial text-3xl sm:text-4xl text-heading-premium">
                             {project.title}
                           </h3>
                           <p className="text-sm sm:text-base text-[var(--text-secondary)] font-light max-w-2xl">
@@ -70,7 +70,7 @@ export function FeaturedProjectsSection() {
                         <div className="md:col-span-4 flex md:justify-end">
                           <Link
                             to={`/stories/${project.storySlug}`}
-                            className="inline-flex items-center gap-2.5 px-6 py-3.5 text-[11px] uppercase tracking-[0.22em] border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all"
+                            className="inline-flex items-center gap-2.5 px-6 py-3.5 font-lemon text-[10px] uppercase tracking-[0.18em] border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all"
                           >
                             <span>View Project</span>
                             <ArrowUpRight className="w-4 h-4" />
@@ -121,14 +121,14 @@ export function FeaturedProjectsSection() {
                         }`}
                       >
                         <div className="space-y-4">
-                          <span className="text-[11px] uppercase tracking-[0.26em] text-[var(--accent)] block">
+                          <span className="font-lemon text-[10px] uppercase tracking-[0.22em] text-gold-metallic block">
                             {project.categoryLabel}
                           </span>
-                          <h3 className="font-editorial text-3xl sm:text-5xl leading-[1.06] text-[var(--text-primary)]">
+                          <h3 className="font-editorial text-3xl sm:text-5xl leading-[1.06] text-heading-premium">
                             {project.title}
                           </h3>
-                          <p className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[var(--text-muted)]">
-                            <MapPin className="w-3.5 h-3.5 text-[var(--accent)]" />
+                          <p className="inline-flex items-center gap-2 font-lemon text-[9.5px] uppercase tracking-[0.16em] text-[var(--text-muted)]">
+                            <MapPin className="w-3.5 h-3.5 text-[var(--accent-text)]" />
                             <span>{project.location}</span>
                           </p>
                           <p className="text-sm sm:text-base leading-relaxed text-[var(--text-secondary)] font-light pt-2">
@@ -139,14 +139,14 @@ export function FeaturedProjectsSection() {
                         <div className="flex flex-wrap items-center gap-4">
                           <Link
                             to={`/stories/${project.storySlug}`}
-                            className="inline-flex items-center gap-2.5 px-6 py-3.5 text-[11px] uppercase tracking-[0.22em] bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors"
+                            className="inline-flex items-center gap-2.5 px-6 py-3.5 font-lemon text-[10px] uppercase tracking-[0.18em] bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors"
                           >
                             <span>Explore Story</span>
                             <ArrowUpRight className="w-4 h-4" />
                           </Link>
                           <Link
                             to={`/services/${project.category}`}
-                            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+                            className="inline-flex items-center gap-2 font-lemon text-[10px] uppercase tracking-[0.18em] text-[var(--text-secondary)] hover:text-[var(--accent-text)] transition-colors"
                           >
                             <span>Service Page</span>
                             <ArrowUpRight className="w-3.5 h-3.5" />

@@ -46,7 +46,12 @@ export function TestimonialsSection() {
         </div>
 
         <EditorialReveal>
-          <div className="border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-12 lg:p-14">
+          <div className="relative overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-12 lg:p-14">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 ambient-light-right"
+            />
+            <div className="relative z-10">
             <AnimatePresence mode="wait">
               <motion.div
                 key={current.id}
@@ -69,30 +74,31 @@ export function TestimonialsSection() {
 
                 <div className="lg:col-span-8 space-y-6">
                   <div className="flex flex-wrap items-center gap-3">
-                    <Quote className="w-6 h-6 text-[var(--accent)]" />
-                    <span className="text-[11px] uppercase tracking-[0.26em] text-[var(--accent)]">
+                    <Quote className="w-6 h-6 text-[var(--accent-text)]" />
+                    <span className="font-lemon text-[10px] uppercase tracking-[0.22em] text-gold-metallic">
                       {current.service}
                     </span>
-                    <span className="text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 border border-[var(--border-subtle)] text-[var(--text-muted)]">
+                    <span className="font-lemon text-[9px] uppercase tracking-[0.16em] px-2.5 py-1 border border-[var(--border-subtle)] text-[var(--text-muted)]">
                       {current.statusLabel}
                     </span>
                   </div>
 
-                  <blockquote className="font-editorial text-2xl sm:text-3xl lg:text-4xl leading-[1.28] text-[var(--text-primary)] font-light italic">
+                  <blockquote className="font-editorial text-2xl sm:text-3xl lg:text-4xl leading-[1.28] text-heading-premium font-light italic pr-1">
                     &ldquo;{current.quote}&rdquo;
                   </blockquote>
 
                   <div className="pt-4 border-t border-[var(--border-subtle)] flex items-center justify-between">
-                    <span className="text-xs uppercase tracking-[0.22em] text-[var(--text-secondary)]">
+                    <span className="font-lemon text-[10px] uppercase tracking-[0.2em] text-[var(--text-secondary)]">
                       {current.clientLabel}
                     </span>
-                    <span className="text-xs text-[var(--text-muted)] tabular-nums">
+                    <span className="font-lemon text-[10px] text-[var(--accent-text)] tabular-nums">
                       0{index + 1} / 0{TESTIMONIAL_SLOTS.length}
                     </span>
                   </div>
                 </div>
               </motion.div>
             </AnimatePresence>
+            </div>
           </div>
         </EditorialReveal>
       </div>

@@ -19,9 +19,6 @@ function getInitialTheme(): ThemeMode {
     if (saved === 'dark' || saved === 'light') {
       return saved;
     }
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-      return 'light';
-    }
   } catch {
     // Fallback to dark default if storage is unavailable
   }

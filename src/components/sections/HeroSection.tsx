@@ -90,6 +90,12 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B0A09]/92 via-[#0B0A09]/55 to-transparent" />
       </motion.div>
 
+      {/* Soft Right-Side Golden-Hour Ambient Rim Light */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 ambient-light-hero"
+      />
+
       {/* Main Content + 3D Layered Editorial Plates */}
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-end">
@@ -101,8 +107,8 @@ export function HeroSection() {
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               className="flex items-center gap-3"
             >
-              <span className="h-[1px] w-8 bg-[#C8A97E]" aria-hidden="true" />
-              <span className="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-[#C8A97E] font-medium">
+              <span className="h-[1px] w-8 bg-[#D4B17A]" aria-hidden="true" />
+              <span className="font-lemon text-[10px] sm:text-[10.5px] uppercase tracking-[0.24em] brand-gold-text font-medium">
                 MS Yogi Studio · Photography &amp; Cinema
               </span>
             </motion.div>
@@ -111,11 +117,13 @@ export function HeroSection() {
               initial={prefersReducedMotion ? false : { opacity: 0.92, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              className="font-editorial text-4xl sm:text-6xl lg:text-[4.5rem] xl:text-[5.1rem] leading-[1.03] tracking-[-0.015em] font-normal text-[#F4EFE6]"
+              className="space-y-2 sm:space-y-3"
             >
-              EVERY FRAME HAS A STORY.
-              <span className="block italic font-light text-[#DEC39C] mt-1 sm:mt-2">
-                EVERY STORY DESERVES TO BE REMEMBERED.
+              <span className="block font-lemon text-[1.95rem] sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem] leading-[1.12] tracking-[0.04em] font-medium brand-ivory-text">
+                EVERY FRAME HAS A STORY.
+              </span>
+              <span className="block font-editorial italic font-light text-3xl sm:text-5xl lg:text-[3.85rem] xl:text-[4.35rem] leading-[1.06] tracking-[-0.01em] brand-gold-text pr-2">
+                Every story deserves to be remembered.
               </span>
             </motion.h1>
 
@@ -123,7 +131,7 @@ export function HeroSection() {
               initial={prefersReducedMotion ? false : { opacity: 0.92, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="text-sm sm:text-base lg:text-lg text-[#D5CEC2] max-w-xl leading-relaxed font-light"
+              className="text-sm sm:text-base lg:text-[1.08rem] text-[#E3DACB] max-w-xl leading-relaxed font-light"
             >
               Where modern Indian elegance meets heartfelt storytelling — turning unforgettable
               Weddings, dreamy Pre-Weddings, bold Fashion, soulful Portraits, striking Commercial
@@ -138,7 +146,7 @@ export function HeroSection() {
             >
               <Link
                 to="/portfolio"
-                className="inline-flex items-center gap-3 px-7 py-4 text-[11px] uppercase tracking-[0.24em] font-medium bg-[#C8A97E] text-[#0D0C0B] hover:bg-[#DEC39C] transition-colors"
+                className="inline-flex items-center gap-3 px-7 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium bg-[#D4B17A] text-[#0D0C0B] hover:bg-[#EBD2A8] transition-colors"
               >
                 <span>Explore Portfolio</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -146,7 +154,7 @@ export function HeroSection() {
               <button
                 type="button"
                 onClick={scrollToEnquiry}
-                className="inline-flex items-center gap-3 px-7 py-4 text-[11px] uppercase tracking-[0.24em] font-medium border border-[#F4EFE6]/30 text-[#F4EFE6] hover:border-[#C8A97E] hover:text-[#C8A97E] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-3 px-7 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium border border-[#F4EFE6]/35 text-[#F7F1E7] hover:border-[#D4B17A] hover:text-[#EBD2A8] transition-colors cursor-pointer"
               >
                 <span>Enquire Now</span>
               </button>
@@ -186,10 +194,10 @@ export function HeroSection() {
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/85 via-black/35 to-transparent text-right">
-                  <span className="text-[10px] uppercase tracking-[0.24em] text-[#C8A97E] block">
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[#E4C388] block">
                     01 · Weddings
                   </span>
-                  <span className="font-editorial text-lg text-[#F4EFE6]">
+                  <span className="font-editorial text-lg text-[#F7F1E7]">
                     {bridePlate.title}
                   </span>
                 </div>
@@ -211,7 +219,7 @@ export function HeroSection() {
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/85 to-transparent">
-                  <span className="text-[9px] uppercase tracking-[0.22em] text-[#C8A97E] block">
+                  <span className="font-lemon text-[8.5px] uppercase tracking-[0.18em] text-[#E4C388] block">
                     05 · Commercial
                   </span>
                 </div>
@@ -221,15 +229,15 @@ export function HeroSection() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="mt-12 sm:mt-14 flex items-center justify-between border-t border-white/15 pt-5 text-[11px] uppercase tracking-[0.24em] text-[#B5ADA0]">
+        <div className="mt-12 sm:mt-14 flex items-center justify-between border-t border-white/15 pt-5 font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[#CFC5B4]">
           <a
             href="#portfolio-intro"
-            className="inline-flex items-center gap-2.5 hover:text-[#C8A97E] transition-colors"
+            className="inline-flex items-center gap-2.5 hover:text-[#EBD2A8] transition-colors"
           >
-            <ArrowDown className="w-3.5 h-3.5 text-[#C8A97E] animate-bounce" />
+            <ArrowDown className="w-3.5 h-3.5 text-[#D4B17A] animate-bounce" />
             <span>Scroll to Explore</span>
           </a>
-          <span className="hidden sm:inline text-[#B5ADA0]">
+          <span className="hidden sm:inline text-[#CFC5B4]">
             Weddings · Pre-Wedding · Fashion · Portraits · Commercial · Cinema
           </span>
         </div>

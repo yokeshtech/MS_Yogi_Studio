@@ -8,7 +8,7 @@ function ServiceExploreLink({ slug, label = 'Explore Gallery' }: { slug: string;
   return (
     <Link
       to={`/services/${slug}`}
-      className="group inline-flex items-center gap-3 pt-2 text-[11px] uppercase tracking-[0.24em] font-medium text-[var(--text-primary)] hover:text-[var(--accent)] transition-colors"
+      className="group inline-flex items-center gap-3 pt-2 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium text-[var(--text-primary)] hover:text-[var(--accent-text)] transition-colors"
     >
       <span className="border-b border-[var(--border-strong)] pb-1 group-hover:border-[var(--accent)] transition-colors">
         {label}
@@ -24,15 +24,15 @@ function ServiceHeaderBlock({ service }: { service: ServiceDetail }) {
   return (
     <div className="space-y-5">
       <div className="flex items-center gap-3">
-        <span className="font-editorial italic text-2xl sm:text-3xl text-[var(--accent)]">
+        <span className="font-editorial italic text-2xl sm:text-3xl text-gold-metallic pr-1">
           {service.index}
         </span>
         <span className="h-[1px] w-8 bg-[var(--border-strong)]" aria-hidden="true" />
-        <span className="text-[11px] uppercase tracking-[0.28em] text-[var(--text-muted)]">
+        <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)]">
           Our Service
         </span>
       </div>
-      <h3 className="font-editorial text-4xl sm:text-5xl lg:text-[3.6rem] leading-[1.04] font-normal uppercase tracking-wide text-[var(--text-primary)]">
+      <h3 className="font-lemon text-3xl sm:text-[2.45rem] lg:text-[2.85rem] leading-[1.12] font-medium uppercase tracking-[0.05em] text-heading-premium">
         {service.name}
       </h3>
       <p className="text-base sm:text-lg leading-relaxed text-[var(--text-secondary)] font-light max-w-lg">
@@ -52,9 +52,13 @@ export function FeaturedServicesSection() {
   return (
     <section
       id="services"
-      className="py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="relative overflow-hidden py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-24 sm:space-y-32">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[680px] ambient-light-right"
+      />
+      <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-24 sm:space-y-32">
         <SectionHeading
           eyebrow="Featured Photography"
           title="DISCOVER OUR WORLD THROUGH OUR SERVICES."
@@ -191,21 +195,25 @@ export function FeaturedServicesSection() {
 
         {/* 05 — COMMERCIAL: The Royal Collection Fine Ear-Piece Luxury Monograph Layout */}
         <EditorialReveal>
-          <article className="bg-[var(--bg-primary)] border border-[var(--border-subtle)] p-6 sm:p-10 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-5 order-2 lg:order-1">
+          <article className="relative overflow-hidden bg-[var(--bg-primary)] border border-[var(--border-subtle)] p-6 sm:p-10 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 ambient-light-right"
+            />
+            <div className="relative z-10 lg:col-span-5 order-2 lg:order-1">
               <ServiceHeaderBlock service={commercial} />
-              <div className="mt-8 pt-6 border-t border-[var(--border-subtle)] grid grid-cols-2 gap-4 text-xs text-[var(--text-muted)] uppercase tracking-[0.18em]">
+              <div className="mt-8 pt-6 border-t border-[var(--border-subtle)] grid grid-cols-2 gap-4 text-xs text-[var(--text-muted)] tracking-[0.08em]">
                 <div>
-                  <span className="block text-[var(--accent)] mb-1">Subject</span>
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] block text-[var(--accent-text)] mb-1">Subject</span>
                   <span>The Royal Collection · Jhumka</span>
                 </div>
                 <div>
-                  <span className="block text-[var(--accent)] mb-1">Discipline</span>
+                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] block text-[var(--accent-text)] mb-1">Discipline</span>
                   <span>Luxury Macro &amp; Botanical Set</span>
                 </div>
               </div>
             </div>
-            <div className="lg:col-span-7 order-1 lg:order-2">
+            <div className="relative z-10 lg:col-span-7 order-1 lg:order-2">
               <Tilt3D maxTilt={4}>
                 <LazyImage
                   src={commercial.primaryImage.src}

@@ -60,10 +60,10 @@ export function Lightbox({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center gap-4">
-              <span className="text-xs tracking-[0.26em] uppercase text-[#C8A97E]">
+              <span className="font-lemon text-[10px] tracking-[0.22em] uppercase text-[#E4C388]">
                 {current.category.replace('-', ' ')}
               </span>
-              <span className="text-xs text-[#B5ADA0] tabular-nums">
+              <span className="font-lemon text-[10px] text-[#CFC5B4] tabular-nums">
                 {String(activeIndex + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}
               </span>
             </div>
@@ -127,11 +127,11 @@ export function Lightbox({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-center gap-3 flex-wrap">
-              <h3 className="font-editorial text-xl sm:text-2xl tracking-wide">
+              <h3 className="font-editorial text-xl sm:text-2xl tracking-wide brand-ivory-text">
                 {current.title}
               </h3>
               {current.location && (
-                <span className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.2em] text-[#C8A97E]">
+                <span className="inline-flex items-center gap-1 font-lemon text-[9.5px] uppercase tracking-[0.16em] text-[#E4C388]">
                   <MapPin className="w-3 h-3" />
                   {current.location}
                 </span>

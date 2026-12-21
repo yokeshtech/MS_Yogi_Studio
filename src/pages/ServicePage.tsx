@@ -64,30 +64,31 @@ export function ServicePage() {
             className={`w-full h-full object-cover opacity-50 ${service.heroImgClassName ?? ''}`}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0B0A09] via-[#0B0A09]/60 to-black/40" />
+          <div className="absolute inset-0 ambient-light-hero" />
         </div>
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 w-full space-y-5">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-[#C8A97E] hover:text-[#DEC39C] transition-colors"
+            className="inline-flex items-center gap-2 font-lemon text-[10px] uppercase tracking-[0.2em] text-[#E4C388] hover:text-[#FFF8EB] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Studio</span>
           </Link>
 
-          <span className="block text-[11px] uppercase tracking-[0.3em] text-[#C8A97E]">
+          <span className="block font-lemon text-[10px] uppercase tracking-[0.24em] brand-gold-text">
             {service.heroEyebrow}
           </span>
 
-          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-[4.8rem] leading-[1.02] font-normal uppercase tracking-wide">
+          <h1 className="font-lemon text-3xl sm:text-5xl lg:text-[3.65rem] leading-[1.1] font-medium uppercase tracking-[0.06em] brand-ivory-text">
             {service.name}
           </h1>
 
-          <p className="font-editorial italic text-xl sm:text-2xl text-[#DEC39C] font-light">
+          <p className="font-editorial italic text-xl sm:text-2xl lg:text-[1.85rem] brand-gold-text font-light pr-1">
             {service.heroHeadline}
           </p>
 
-          <p className="text-sm sm:text-base text-[#D5CEC2] max-w-2xl leading-relaxed font-light">
+          <p className="text-sm sm:text-base text-[#E3DACB] max-w-2xl leading-relaxed font-light">
             {service.intro}
           </p>
         </div>
@@ -111,7 +112,7 @@ export function ServicePage() {
           <div className="lg:col-span-5">
             <EditorialReveal delay={0.15}>
               <div className="border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-8 space-y-4">
-                <span className="text-[11px] uppercase tracking-[0.26em] text-[var(--accent)] block">
+                <span className="font-lemon text-[10px] uppercase tracking-[0.22em] text-gold-metallic block">
                   What We Craft
                 </span>
                 <ul className="space-y-3">
@@ -228,7 +229,7 @@ export function ServicePage() {
       <section className="py-16 sm:py-20 bg-[var(--bg-primary)] theme-surface">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
           <div className="text-center max-w-2xl mx-auto space-y-5">
-            <h2 className="font-editorial text-3xl sm:text-4xl text-[var(--text-primary)] leading-tight">
+            <h2 className="font-editorial text-3xl sm:text-4xl text-heading-premium leading-tight">
               Planning your {service.name.toLowerCase()} story?
             </h2>
             <p className="text-sm sm:text-base text-[var(--text-secondary)] font-light">
@@ -238,7 +239,7 @@ export function ServicePage() {
               <button
                 type="button"
                 onClick={openEnquiry}
-                className="inline-flex items-center gap-3 px-8 py-4 text-[11px] uppercase tracking-[0.24em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-3 px-8 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
               >
                 <span>Begin Your Story</span>
                 <ArrowUpRight className="w-4 h-4" />

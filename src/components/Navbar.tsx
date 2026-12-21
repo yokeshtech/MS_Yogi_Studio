@@ -133,10 +133,10 @@ export function Navbar() {
                   }`}
                 />
                 <span
-                  className={`text-[8.5px] font-medium uppercase tracking-[0.46em] pl-[0.46em] transition-colors ${
+                  className={`font-lemon text-[8px] font-medium uppercase tracking-[0.42em] pl-[0.42em] transition-colors ${
                     useLightLogo
-                      ? 'text-[#0F2E26]/80 group-hover:text-[#0F2E26]'
-                      : 'text-[#DEC39C]/90 group-hover:text-[#F4EFE6]'
+                      ? 'text-[#735020] group-hover:text-[#0F2E26]'
+                      : 'text-[#E7CA96] group-hover:text-[#FFF8EB]'
                   }`}
                 >
                   Studio
@@ -159,7 +159,7 @@ export function Navbar() {
             <Link
               to="/"
               data-active={location.pathname === '/' && !location.hash}
-              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors ${navMutedClass}`}
+              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors ${navMutedClass}`}
             >
               Home
             </Link>
@@ -177,7 +177,7 @@ export function Navbar() {
                 aria-haspopup="true"
                 onClick={() => setServicesOpen((o) => !o)}
                 data-active={isServiceRoute}
-                className={`editorial-underline flex items-center gap-1.5 text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+                className={`editorial-underline flex items-center gap-1.5 font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
               >
                 <span>Services</span>
                 <ChevronDown
@@ -198,7 +198,7 @@ export function Navbar() {
                   >
                     <div className="bg-[var(--bg-elevated)] border border-[var(--border-subtle)] shadow-[var(--card-shadow)] p-3">
                       <div className="px-3 py-1.5 border-b border-[var(--border-subtle)] mb-1.5">
-                        <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--accent)]">
+                        <span className="font-lemon text-[9.5px] uppercase tracking-[0.22em] text-[var(--accent-text)]">
                           Our Services
                         </span>
                       </div>
@@ -209,10 +209,10 @@ export function Navbar() {
                             <li key={service.slug}>
                               <Link
                                 to={`/services/${service.slug}`}
-                                className={`flex items-center justify-between px-3 py-2.5 text-xs tracking-[0.12em] uppercase transition-colors ${
+                                className={`flex items-center justify-between px-3 py-2.5 font-lemon text-[10px] tracking-[0.14em] uppercase transition-colors ${
                                   active
-                                    ? 'bg-[var(--bg-gallery)] text-[var(--accent)]'
-                                    : 'text-[var(--text-primary)] hover:bg-[var(--bg-secondary)] hover:text-[var(--accent)]'
+                                    ? 'bg-[var(--bg-gallery)] text-[var(--accent-text)]'
+                                    : 'text-[var(--text-primary)] hover:bg-[var(--bg-secondary)] hover:text-[var(--accent-text)]'
                                 }`}
                               >
                                 <span className="flex items-center gap-3">
@@ -236,7 +236,7 @@ export function Navbar() {
             <Link
               to="/portfolio"
               data-active={location.pathname === '/portfolio'}
-              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors ${navMutedClass}`}
+              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors ${navMutedClass}`}
             >
               Portfolio
             </Link>
@@ -244,7 +244,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => handleSectionLink('about')}
-              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
             >
               About Us
             </button>
@@ -252,7 +252,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => handleSectionLink('contact')}
-              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
             >
               Contact
             </button>
@@ -298,7 +298,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={handleEnquireClick}
-              className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-[11px] uppercase tracking-[0.22em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 font-lemon text-[10px] uppercase tracking-[0.18em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
             >
               <span>Enquire Now</span>
             </button>
@@ -368,7 +368,7 @@ export function Navbar() {
                               key={s.slug}
                               to={`/services/${s.slug}`}
                               onClick={() => setMobileMenuOpen(false)}
-                              className="flex items-center justify-between py-2 text-sm uppercase tracking-[0.18em] text-[var(--text-secondary)] hover:text-[var(--accent)]"
+                              className="flex items-center justify-between py-2 font-lemon text-[11px] uppercase tracking-[0.16em] text-[var(--text-secondary)] hover:text-[var(--accent-text)]"
                             >
                               <span>
                                 <span className="font-editorial italic text-[var(--accent)] mr-3">
@@ -414,7 +414,7 @@ export function Navbar() {
                 <button
                   type="button"
                   onClick={handleEnquireClick}
-                  className="w-full py-3.5 text-xs uppercase tracking-[0.24em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)]"
+                  className="w-full py-3.5 font-lemon text-[11px] uppercase tracking-[0.2em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)]"
                 >
                   Enquire Now
                 </button>

@@ -32,7 +32,7 @@ export function BehindTheScenesSection() {
                     {/* Center Node Marker */}
                     <div
                       aria-hidden="true"
-                      className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 items-center justify-center bg-[var(--bg-secondary)] border border-[var(--accent)] text-[11px] font-editorial italic text-[var(--accent)] z-10"
+                      className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 items-center justify-center bg-[var(--bg-secondary)] border border-[var(--accent)] text-xs font-lemon text-[var(--accent-text)] z-10"
                     >
                       {stage.step}
                     </div>
@@ -45,13 +45,13 @@ export function BehindTheScenesSection() {
                           : 'md:text-left md:pl-8 md:col-start-8 md:order-2'
                       }`}
                     >
-                      <span className="md:hidden font-editorial italic text-2xl text-[var(--accent)] block">
+                      <span className="md:hidden font-lemon text-lg text-[var(--accent-text)] block">
                         {stage.step}
                       </span>
-                      <span className="text-[11px] uppercase tracking-[0.28em] text-[var(--accent)] block">
+                      <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-gold-metallic block">
                         Stage {stage.step}
                       </span>
-                      <h3 className="font-editorial text-3xl sm:text-4xl tracking-wide text-[var(--text-primary)]">
+                      <h3 className="font-editorial text-3xl sm:text-4xl tracking-wide text-heading-premium">
                         {stage.step} — {stage.title}
                       </h3>
                       <p className="text-base text-[var(--text-primary)] font-normal">
