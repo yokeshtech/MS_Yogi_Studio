@@ -12,7 +12,7 @@ export function BehindTheScenesSection() {
         <SectionHeading
           eyebrow="Behind The Scenes"
           title="BEHIND EVERY BEAUTIFUL PHOTOGRAPH IS A TEAM THAT TRULY CARES."
-          subtitle="Five deliberate stages — from quiet discovery conversations to colour-calibrated archival delivery."
+          subtitle="Five deliberate stages - from quiet discovery conversations to colour-calibrated archival delivery."
         />
 
         {/* Animated Vertical Editorial Timeline */}
@@ -52,7 +52,7 @@ export function BehindTheScenesSection() {
                         Stage {stage.step}
                       </span>
                       <h3 className="font-editorial text-3xl sm:text-4xl tracking-wide text-heading-premium">
-                        {stage.step} — {stage.title}
+                        {stage.step} - {stage.title}
                       </h3>
                       <p className="text-base text-[var(--text-primary)] font-normal">
                         {stage.description}

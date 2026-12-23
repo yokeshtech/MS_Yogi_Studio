@@ -40,13 +40,13 @@ export const SERVICES: ServiceDetail[] = [
     index: '01',
     name: 'Weddings',
     shortDesc: 'Beautiful photos of your wedding, family, and happy moments.',
-    heroEyebrow: '01 — WEDDING PHOTOGRAPHY',
+    heroEyebrow: '01 - WEDDING PHOTOGRAPHY',
     heroHeadline: 'Love, smiles, and happy wedding memories.',
     intro:
       'From morning temple weddings to evening receptions, we take clear and natural photos of every special moment.',
     philosophyTitle: 'Real Moments, Real Happiness',
     philosophyBody:
-      'A wedding is full of sweet moments — holding hands, a mother’s happy smile, and laughing with family. We quietly take natural photos so you can keep these memories forever.',
+      'A wedding is full of sweet moments - holding hands, a mother’s happy smile, and laughing with family. We quietly take natural photos so you can keep these memories forever.',
     highlights: [
       'Hindu, Christian & Muslim Weddings',
       'Bride Dress & Jewellery Photos',
@@ -81,7 +81,7 @@ export const SERVICES: ServiceDetail[] = [
     index: '02',
     name: 'Pre-Wedding',
     shortDesc: 'Fun couple photos and love stories before your wedding day.',
-    heroEyebrow: '02 — PRE-WEDDING STORIES',
+    heroEyebrow: '02 - PRE-WEDDING STORIES',
     heroHeadline: 'Sweet love stories in natural light.',
     intro:
       'Before your wedding, relax and enjoy a fun photo shoot with your partner at the beach or in nice outdoor places.',
@@ -115,7 +115,7 @@ export const SERVICES: ServiceDetail[] = [
     index: '03',
     name: 'Fashion',
     shortDesc: 'Stylish photos for clothing brands, designers, and models.',
-    heroEyebrow: '03 — FASHION EDITORIALS',
+    heroEyebrow: '03 - FASHION EDITORIALS',
     heroHeadline: 'Good light, great style, and clear looks.',
     intro:
       'We take sharp, stylish photos for designers, clothing shops, models, and new dress collections.',
@@ -147,7 +147,7 @@ export const SERVICES: ServiceDetail[] = [
     index: '04',
     name: 'Portraits',
     shortDesc: 'Nice personal photos, family photos, and work profile pictures.',
-    heroEyebrow: '04 — PORTRAITURE',
+    heroEyebrow: '04 - PORTRAITURE',
     heroHeadline: 'Natural smiles and clear personal photos.',
     intro:
       'From solo portraits and family functions to kids and office profile photos, we take simple and nice pictures of you.',
@@ -180,7 +180,7 @@ export const SERVICES: ServiceDetail[] = [
     index: '05',
     name: 'Commercial',
     shortDesc: 'Clear photos for your business, products, and ads.',
-    heroEyebrow: '05 — COMMERCIAL & BRAND',
+    heroEyebrow: '05 - COMMERCIAL & BRAND',
     heroHeadline: 'Clear photos that make your brand look great.',
     intro:
       'We take sharp product photos for jewellery, handmade items, shops, and brands so customers notice your work right away.',
@@ -209,7 +209,7 @@ export const SERVICES: ServiceDetail[] = [
     index: '06',
     name: 'Cinema',
     shortDesc: 'Beautiful wedding videos, love stories, and promo videos.',
-    heroEyebrow: '06 — CINEMATOGRAPHY',
+    heroEyebrow: '06 - CINEMATOGRAPHY',
     heroHeadline: 'Videos that bring your memories back.',
     intro:
       'We make smooth, clear videos with real sounds and warm lighting so you can watch and feel your special day again.',
@@ -257,7 +257,7 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
     id: 'proj-weddings',
     title: 'Temple Vows in Turmeric Silk',
     category: 'weddings',
-    categoryLabel: '01 — Weddings',
+    categoryLabel: '01 - Weddings',
     location: 'South Indian Heritage Temple',
     subtitle: 'Sacred garlands, henna-adorned hands, and sunlit stone steps captured with quiet reverence.',
     image: MEDIA_BY_ID['wedding-temple-hands'],
@@ -268,7 +268,7 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
     id: 'proj-prewedding',
     title: 'Ochre Streets & Crimson Tide',
     category: 'pre-wedding',
-    categoryLabel: '02 — Pre-Wedding',
+    categoryLabel: '02 - Pre-Wedding',
     location: 'Puducherry & Coromandel Coast',
     subtitle: 'Sunlit heritage facades transitioning into barefoot moments along the morning surf.',
     image: MEDIA_BY_ID['prewedding-heritage-forehead'],
@@ -279,7 +279,7 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
     id: 'proj-fashion',
     title: 'Twilight Silhouette & Crimson Arches',
     category: 'fashion',
-    categoryLabel: '03 — Fashion',
+    categoryLabel: '03 - Fashion',
     location: 'Palace Courtyard & Evening Boulevard',
     subtitle: 'Contrasting architectural colour blocking with warm nocturnal street editorial lighting.',
     image: MEDIA_BY_ID['fashion-temple-black-silk'],
@@ -290,7 +290,7 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
     id: 'proj-portraits',
     title: 'Lunar Grace & Nocturnal Florals',
     category: 'portraits',
-    categoryLabel: '04 — Portraits',
+    categoryLabel: '04 - Portraits',
     location: 'Studio & Twilight Estate',
     subtitle: 'Chiaroscuro moonlit profiles paired with warm Edison-bulb garden portraiture.',
     image: MEDIA_BY_ID['portrait-floral-arch-night'],
@@ -299,9 +299,9 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
   },
   {
     id: 'proj-commercial',
-    title: 'The Royal Collection — Fine Jhumka',
+    title: 'The Royal Collection - Fine Jhumka',
     category: 'commercial',
-    categoryLabel: '05 — Commercial',
+    categoryLabel: '05 - Commercial',
     location: 'Macro Jewellery Studio',
     subtitle: 'Natural dew, lush foliage, and precision lighting celebrating heirloom goldsmithing.',
     image: MEDIA_BY_ID['commercial-royal-jhumka'],
@@ -311,7 +311,7 @@ export const FEATURED_PROJECTS: FeaturedProjectItem[] = [
     id: 'proj-cinema',
     title: 'Golden Hour & Ballroom Flourish',
     category: 'cinema',
-    categoryLabel: '06 — Cinema',
+    categoryLabel: '06 - Cinema',
     location: 'Sunset Ridge & Grand Ballroom',
     subtitle: 'Backlit rim light and candid reception motion frames graded in warm film tones.',
     image: MEDIA_BY_ID['cinema-golden-hour-silhouette'],
@@ -442,7 +442,7 @@ export const PHOTOGRAPHY_STORIES: PhotographyStory[] = [
     shortDescription:
       'Expressive styling, vibrant architectural framing, and nocturnal bokeh crafted with editorial poise.',
     narrative:
-      'Fashion storytelling thrives on contrast — crisp architectural lines against sweeping silk, twilight city glow against metallic beadwork. Each frame treats wardrobe and expression as living sculpture.',
+      'Fashion storytelling thrives on contrast - crisp architectural lines against sweeping silk, twilight city glow against metallic beadwork. Each frame treats wardrobe and expression as living sculpture.',
     coverImage: MEDIA_BY_ID['fashion-evening-editorial'],
     photoIds: [
       'fashion-evening-editorial',
@@ -480,7 +480,7 @@ export const PHOTOGRAPHY_STORIES: PhotographyStory[] = [
     location: 'Commercial Macro Studio',
     note: 'Curated Showcase Story',
     shortDescription:
-      'The Royal Collection jhumka campaign — macro craftsmanship set against dewy botanical foliage.',
+      'The Royal Collection jhumka campaign - macro craftsmanship set against dewy botanical foliage.',
     narrative:
       'Luxury product photography succeeds when texture tells the brand story. Here, pearl drops, emerald inlays, and antique gold filigree rest against deep green leaves to evoke organic opulence.',
     coverImage: MEDIA_BY_ID['commercial-royal-jhumka'],
@@ -500,7 +500,7 @@ export const PHOTOGRAPHY_STORIES: PhotographyStory[] = [
     shortDescription:
       'Radiant golden-hour silhouettes and candid reception frames crafted for cinematic storytelling.',
     narrative:
-      'Built from living light and unguarded emotion, our cinema stills bridge still photography and motion picture aesthetics — warm sun flares, rhythmic motion, and atmospheric depth.',
+      'Built from living light and unguarded emotion, our cinema stills bridge still photography and motion picture aesthetics - warm sun flares, rhythmic motion, and atmospheric depth.',
     coverImage: MEDIA_BY_ID['cinema-golden-hour-silhouette'],
     photoIds: [
       'cinema-golden-hour-silhouette',
@@ -620,7 +620,7 @@ export const TESTIMONIAL_SLOTS: TestimonialSlot[] = [
     service: 'Pre-Wedding',
     statusLabel: 'Sample Review',
     quote:
-      'We did not want stiff poses at all, and they understood that right away. Our shoot in Puducherry felt like just roaming around and having fun together. Every photo looks so natural and warm — we still cannot pick just one to frame!',
+      'We did not want stiff poses at all, and they understood that right away. Our shoot in Puducherry felt like just roaming around and having fun together. Every photo looks so natural and warm - we still cannot pick just one to frame!',
     clientLabel: 'Pre-Wedding Client · Puducherry',
     image: MEDIA_BY_ID['prewedding-heritage-forehead'],
   },

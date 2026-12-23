@@ -15,7 +15,7 @@ export function FeaturedProjectsSection() {
           <SectionHeading
             eyebrow="Featured Projects"
             title="STORIES BEYOND ORDINARY FRAMES."
-            subtitle="Selected works spanning all our services — Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema."
+            subtitle="Selected works spanning all our services - Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema."
           />
           <EditorialReveal>
             <Link

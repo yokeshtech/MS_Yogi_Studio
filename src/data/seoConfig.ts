@@ -80,19 +80,19 @@ export interface RouteSeoMeta {
 
 export const HOME_SEO: RouteSeoMeta = {
   path: '/',
-  title: 'MS Yogi Studio — Wedding Photography & Cinematography in Cuddalore, Puducherry & Chennai',
+  title: 'MS Yogi Studio - Wedding Photography & Cinematography in Cuddalore, Puducherry & Chennai',
   description:
     'MS Yogi Studio is a photography and cinematography studio in Cuddalore, Tamil Nadu with 7+ years of experience crafting Weddings, Pre-Wedding, Fashion, Portraits, Commercial & Cinema stories across Puducherry, Chennai, and South India.',
   keywords:
     'MS Yogi Studio, wedding photographer Cuddalore, photography studio Cuddalore, Puducherry pre-wedding photographer, Chennai wedding photography, South Indian wedding cinematography, fashion photography Tamil Nadu, jewellery product photography, Valaikappu photography',
   ogImage: DEFAULT_OG_IMAGE,
-  ogImageAlt: 'MS Yogi Studio — Wedding Photography & Cinematography in Cuddalore, Puducherry & Chennai',
+  ogImageAlt: 'MS Yogi Studio - Wedding Photography & Cinematography in Cuddalore, Puducherry & Chennai',
   ogType: 'website',
 };
 
 export const PORTFOLIO_SEO: RouteSeoMeta = {
   path: '/portfolio',
-  title: 'Portfolio Gallery | MS Yogi Studio — Weddings, Pre-Wedding, Fashion & Cinema',
+  title: 'Portfolio Gallery | MS Yogi Studio - Weddings, Pre-Wedding, Fashion & Cinema',
   description:
     'Explore the complete MS Yogi Studio portfolio archive featuring South Indian weddings, Puducherry pre-wedding stories, fashion editorials, family portraits, gold jewellery macro photography, and cinema frames.',
   keywords:
@@ -120,7 +120,7 @@ const SERVICE_SEO_COPY: Record<ServiceSlug, { title: string; description: string
   fashion: {
     title: 'Fashion & Editorial Photography in Tamil Nadu | MS Yogi Studio',
     description:
-      'Stylish fashion editorial photography for clothing brands, designers, silk saree boutiques, and models in Cuddalore, Puducherry, and Chennai — ready for print and Instagram.',
+      'Stylish fashion editorial photography for clothing brands, designers, silk saree boutiques, and models in Cuddalore, Puducherry, and Chennai - ready for print and Instagram.',
     keywords:
       'fashion photographer Cuddalore, silk saree lookbook shoot, bridal wear editorial Tamil Nadu, boutique fashion photography Chennai, model portfolio shoot Puducherry',
   },
@@ -330,7 +330,7 @@ export function buildServiceSchema(slug: ServiceSlug) {
       {
         '@type': 'Service',
         '@id': `${SITE_URL}/services/${service.slug}#service`,
-        name: `${service.name} Photography — ${STUDIO_INFO.fullName}`,
+        name: `${service.name} Photography - ${STUDIO_INFO.fullName}`,
         serviceType: `${service.name} Photography`,
         description: `${service.intro} ${service.philosophyBody}`,
         url: `${SITE_URL}/services/${service.slug}`,

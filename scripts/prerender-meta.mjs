@@ -32,7 +32,7 @@ const ROUTES = [
     path: '/portfolio',
     priority: '0.9',
     changefreq: 'weekly',
-    title: 'Portfolio Gallery | MS Yogi Studio — Weddings, Pre-Wedding, Fashion & Cinema',
+    title: 'Portfolio Gallery | MS Yogi Studio - Weddings, Pre-Wedding, Fashion & Cinema',
     description:
       'Explore the complete MS Yogi Studio portfolio archive featuring South Indian weddings, Puducherry pre-wedding stories, fashion editorials, family portraits, gold jewellery macro photography, and cinema frames.',
     keywords:
@@ -40,13 +40,13 @@ const ROUTES = [
     ogImage: DEFAULT_OG,
     ogImageAlt: 'Complete Photography & Cinema Archive by MS Yogi Studio',
     breadcrumbName: 'Portfolio',
-    heading: 'MS Yogi Studio — Complete Portfolio Archive',
+    heading: 'MS Yogi Studio - Complete Portfolio Archive',
     body: 'Browse curated South Indian photography and cinematography across Weddings, Pre-Wedding, Fashion, Portraits, Commercial Jewellery, and Cinema from Cuddalore, Puducherry, Chennai, and Tamil Nadu.',
     images: [
       { loc: '/images/client/wedding-temple-hands.webp', title: 'Holding Hands at the Temple' },
       { loc: '/images/client/wedding-temple-steps-couple.webp', title: 'Smiling on the Temple Steps' },
-      { loc: '/images/client/wedding-reception-adore.webp', title: 'Adore Always — Reception' },
-      { loc: '/images/client/prewedding-heritage-forehead.webp', title: 'Yellow Street Love — Puducherry' },
+      { loc: '/images/client/wedding-reception-adore.webp', title: 'Adore Always - Reception' },
+      { loc: '/images/client/prewedding-heritage-forehead.webp', title: 'Yellow Street Love - Puducherry' },
       { loc: '/images/client/prewedding-beach-walk.webp', title: 'Walk by the Sea' },
       { loc: '/images/client/fashion-evening-editorial.webp', title: 'Evening Street Style' },
       { loc: '/images/client/portrait-moon-silhouette.webp', title: 'Moonlight Profile' },
@@ -67,7 +67,7 @@ const ROUTES = [
     ogImage: `${SITE_URL}/images/client/wedding-kanjeevaram-bride-hero.webp`,
     ogImageAlt: 'South Indian bride in gold silk saree wearing her jhumka earring in front of a mirror',
     breadcrumbName: 'Weddings',
-    heading: 'Wedding Photography — MS Yogi Studio',
+    heading: 'Wedding Photography - MS Yogi Studio',
     body: 'From morning temple weddings to evening receptions, MS Yogi Studio captures Hindu, Christian & Muslim weddings, bridal dress and jewellery portraits, family group photos, and Valaikappu celebrations across Cuddalore, Puducherry, Chennai, and Tamil Nadu.',
     images: [
       { loc: '/images/client/wedding-kanjeevaram-bride.webp', title: 'Bride in Mirror Light' },
@@ -75,7 +75,7 @@ const ROUTES = [
       { loc: '/images/client/wedding-temple-garlands.webp', title: 'Yellow Silk & Jasmine' },
       { loc: '/images/client/wedding-temple-rituals-grid.webp', title: 'Temple Wedding Moments' },
       { loc: '/images/client/wedding-temple-steps-couple.webp', title: 'Smiling on the Temple Steps' },
-      { loc: '/images/client/wedding-reception-adore.webp', title: 'Adore Always — Reception' },
+      { loc: '/images/client/wedding-reception-adore.webp', title: 'Adore Always - Reception' },
       { loc: '/images/client/wedding-reception-close.webp', title: 'Warm Lights & Love' },
       { loc: '/images/client/wedding-valaikappu-bond.webp', title: 'Valaikappu Celebration' },
     ],
@@ -93,7 +93,7 @@ const ROUTES = [
     ogImage: `${SITE_URL}/images/client/prewedding-beach-walk.webp`,
     ogImageAlt: 'Couple walking barefoot on the beach in matching red pre-wedding outfits',
     breadcrumbName: 'Pre-Wedding',
-    heading: 'Pre-Wedding Photography — MS Yogi Studio',
+    heading: 'Pre-Wedding Photography - MS Yogi Studio',
     body: 'Relaxed outdoor couple shoots at beaches, Puducherry heritage streets, and scenic Coromandel Coast locations with outfit, matching colour, and morning or sunset lighting guidance.',
     images: [
       { loc: '/images/client/prewedding-beach-walk.webp', title: 'Walk by the Sea' },
@@ -112,14 +112,14 @@ const ROUTES = [
     changefreq: 'monthly',
     title: 'Fashion & Editorial Photography in Tamil Nadu | MS Yogi Studio',
     description:
-      'Stylish fashion editorial photography for clothing brands, designers, silk saree boutiques, and models in Cuddalore, Puducherry, and Chennai — ready for print and Instagram.',
+      'Stylish fashion editorial photography for clothing brands, designers, silk saree boutiques, and models in Cuddalore, Puducherry, and Chennai - ready for print and Instagram.',
     keywords:
       'fashion photographer Cuddalore, silk saree lookbook shoot, bridal wear editorial Tamil Nadu, boutique fashion photography Chennai, model portfolio shoot Puducherry',
     ogImage: `${SITE_URL}/images/client/fashion-evening-editorial.webp`,
     ogImageAlt: 'Evening street fashion photo of a woman in a sparkly dress with a handbag and city lights',
     breadcrumbName: 'Fashion',
-    heading: 'Fashion & Editorial Photography — MS Yogi Studio',
-    body: 'Sharp, stylish photography for designer dress collections, bridal wear boutiques, silk sarees, clothing shops, and models — ready for print campaigns and Instagram.',
+    heading: 'Fashion & Editorial Photography - MS Yogi Studio',
+    body: 'Sharp, stylish photography for designer dress collections, bridal wear boutiques, silk sarees, clothing shops, and models - ready for print campaigns and Instagram.',
     images: [
       { loc: '/images/client/fashion-evening-editorial.webp', title: 'Evening Street Style' },
       { loc: '/images/client/fashion-gold-silk-portrait.jpg', title: 'Gold Silk Smile' },
@@ -139,7 +139,7 @@ const ROUTES = [
     ogImage: `${SITE_URL}/images/client/fashion-gold-silk-portrait.jpg`,
     ogImageAlt: 'Smiling South Indian woman in a gold silk saree with traditional jewellery',
     breadcrumbName: 'Portraits',
-    heading: 'Portrait & Family Photography — MS Yogi Studio',
+    heading: 'Portrait & Family Photography - MS Yogi Studio',
     body: 'Solo studio portraits, family functions, kids outdoor garden shoots, and office profile headshots crafted with comfortable posing and natural lighting.',
     images: [
       { loc: '/images/client/portrait-moon-silhouette.webp', title: 'Moonlight Profile' },
@@ -163,7 +163,7 @@ const ROUTES = [
     ogImage: `${SITE_URL}/images/client/commercial-royal-jhumka.webp`,
     ogImageAlt: 'Close-up product photo of gold, pearl, and green stone jhumka earrings on fresh green leaves',
     breadcrumbName: 'Commercial',
-    heading: 'Commercial & Jewellery Photography — MS Yogi Studio',
+    heading: 'Commercial & Jewellery Photography - MS Yogi Studio',
     body: 'Clean macro photography for gold and bridal jewellery, handmade products, and commercial brands, with accurate colours ready for ads, posters, websites, and online stores.',
     images: [
       { loc: '/images/client/commercial-royal-jhumka.webp', title: 'Gold Jhumka Close-Up' },
@@ -182,7 +182,7 @@ const ROUTES = [
     ogImage: `${SITE_URL}/images/client/cinema-golden-hour-silhouette.webp`,
     ogImageAlt: 'Warm sunset photo of a couple touching foreheads against glowing sunlight',
     breadcrumbName: 'Cinema',
-    heading: 'Cinematography & Wedding Films — MS Yogi Studio',
+    heading: 'Cinematography & Wedding Films - MS Yogi Studio',
     body: 'Full wedding films, short highlight teasers, pre-wedding love story videos, and business promo films crafted with clean audio and warm cinematic colour grading.',
     images: [
       { loc: '/images/client/cinema-golden-hour-silhouette.webp', title: 'Sunset Love Frame' },
@@ -226,7 +226,7 @@ function buildRouteJsonLd(route) {
     graph.push({
       '@type': 'Service',
       '@id': `${canonicalUrl}#service`,
-      name: `${route.breadcrumbName} Photography — MS Yogi Studio`,
+      name: `${route.breadcrumbName} Photography - MS Yogi Studio`,
       serviceType: `${route.breadcrumbName} Photography`,
       description: route.description,
       url: canonicalUrl,
@@ -356,7 +356,7 @@ function main() {
       priority: '1.0',
       changefreq: 'weekly',
       images: [
-        { loc: '/images/og-cover.jpg', title: 'MS Yogi Studio — Photography & Cinematography' },
+        { loc: '/images/og-cover.jpg', title: 'MS Yogi Studio - Photography & Cinematography' },
         { loc: '/images/client/cinema-golden-hour-silhouette.webp', title: 'Sunset Love Frame' },
         { loc: '/images/client/wedding-kanjeevaram-bride.webp', title: 'Bride in Mirror Light' },
         { loc: '/images/client/commercial-royal-jhumka.webp', title: 'Gold Jhumka Close-Up' },

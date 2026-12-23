@@ -73,7 +73,7 @@ export function AboutSection() {
                     Photography Philosophy
                   </h3>
                   <p className="text-sm text-[var(--text-secondary)] font-light leading-relaxed">
-                    Good light, real smiles, and neat framing matter more than short-lived trends —
+                    Good light, real smiles, and neat framing matter more than short-lived trends -
                     so your photos look great today and for years to come.
                   </p>
                 </div>

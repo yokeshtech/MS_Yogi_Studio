@@ -62,10 +62,10 @@ export function FeaturedServicesSection() {
         <SectionHeading
           eyebrow="Featured Photography"
           title="DISCOVER OUR WORLD THROUGH OUR SERVICES."
-          subtitle="Our creative services crafted with care — each presented in its own unique style."
+          subtitle="Our creative services crafted with care - each presented in its own unique style."
         />
 
-        {/* 01 — WEDDINGS: Asymmetric Dual Portrait Overlap */}
+        {/* 01 - WEDDINGS: Asymmetric Dual Portrait Overlap */}
         <EditorialReveal>
           <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 relative">
@@ -102,7 +102,7 @@ export function FeaturedServicesSection() {
           </article>
         </EditorialReveal>
 
-        {/* 02 — PRE-WEDDING: Reversed Split with Full-Height Coastal & Heritage Pair */}
+        {/* 02 - PRE-WEDDING: Reversed Split with Full-Height Coastal & Heritage Pair */}
         <EditorialReveal>
           <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-5 order-2 lg:order-1">
@@ -137,7 +137,7 @@ export function FeaturedServicesSection() {
           </article>
         </EditorialReveal>
 
-        {/* 03 — FASHION: Street Editorial Plate */}
+        {/* 03 - FASHION: Street Editorial Plate */}
         <EditorialReveal>
           <article className="flex flex-col lg:flex-row lg:items-center lg:justify-center gap-8 lg:gap-16">
             <div className="lg:max-w-lg w-full">
@@ -158,7 +158,7 @@ export function FeaturedServicesSection() {
           </article>
         </EditorialReveal>
 
-        {/* 04 — PORTRAITS: Chiaroscuro Moon Silhouette + Jasmine Glow */}
+        {/* 04 - PORTRAITS: Chiaroscuro Moon Silhouette + Jasmine Glow */}
         <EditorialReveal>
           <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-6">
@@ -191,7 +191,7 @@ export function FeaturedServicesSection() {
           </article>
         </EditorialReveal>
 
-        {/* 05 — COMMERCIAL: The Royal Collection Fine Ear-Piece Luxury Monograph Layout */}
+        {/* 05 - COMMERCIAL: The Royal Collection Fine Ear-Piece Luxury Monograph Layout */}
         <EditorialReveal>
           <article className="relative overflow-hidden bg-[var(--bg-primary)] border border-[var(--border-subtle)] p-6 sm:p-8 lg:p-10 grid lg:grid-cols-12 gap-8 items-center">
             <div
@@ -226,7 +226,7 @@ export function FeaturedServicesSection() {
           </article>
         </EditorialReveal>
 
-        {/* 06 — CINEMA: Golden Hour & Grand Ballroom Motion Frames */}
+        {/* 06 - CINEMA: Golden Hour & Grand Ballroom Motion Frames */}
         <EditorialReveal>
           <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 grid grid-cols-12 gap-4 sm:gap-6 items-center">

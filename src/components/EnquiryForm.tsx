@@ -117,7 +117,7 @@ export function EnquiryForm({
   const formattedBody = buildFormattedBody(values);
 
   const mailtoHref = `mailto:${STUDIO_INFO.email}?subject=${encodeURIComponent(
-    `Enquiry: ${values.service || 'Photography'} — ${values.name || 'New Client'}`
+    `Enquiry: ${values.service || 'Photography'} - ${values.name || 'New Client'}`
   )}&body=${encodeURIComponent(formattedBody)}`;
 
   const whatsappHref = `https://wa.me/${STUDIO_INFO.whatsappNumber}?text=${encodeURIComponent(
@@ -277,7 +277,7 @@ export function EnquiryForm({
               const label = s.slug === 'cinema' ? 'Other Events' : s.name;
               return (
                 <option key={s.slug} value={label}>
-                  {s.index} — {label}
+                  {s.index} - {label}
                 </option>
               );
             })}

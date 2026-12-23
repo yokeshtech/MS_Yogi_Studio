@@ -21,7 +21,7 @@ interface GallerySectionProps {
 export function GallerySection({
   eyebrow = 'Editorial Gallery',
   title = 'CURATED FRAMES FROM OUR ARCHIVE.',
-  subtitle = 'Filter across Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema — click any frame to enter full-screen lightbox view.',
+  subtitle = 'Filter across Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema - click any frame to enter full-screen lightbox view.',
   initialFilter = 'all',
   items = MEDIA_ASSETS,
   hideFilters = false,

@@ -134,7 +134,7 @@ export function HeroSection() {
               transition={{ duration: 0.55, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
               className="font-hero-body text-sm sm:text-base lg:text-[1.08rem] text-[#E3DACB] max-w-xl leading-relaxed font-light"
             >
-              Where modern Indian elegance meets heartfelt storytelling — turning unforgettable
+              Where modern Indian elegance meets heartfelt storytelling - turning unforgettable
               Weddings, dreamy Pre-Weddings, bold Fashion, soulful Portraits, striking Commercial
               work, and breathtaking Cinema into timeless art.
             </motion.p>

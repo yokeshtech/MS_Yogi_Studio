@@ -18,7 +18,7 @@ const REEL_CHAPTERS = [
     media: MEDIA_BY_ID['wedding-temple-hands'],
   },
   {
-    title: 'Flourish — Grand Reception',
+    title: 'Flourish - Grand Reception',
     category: 'Evening Cinema',
     caption: 'Candid joy and editorial pacing beneath ballroom chandeliers.',
     media: MEDIA_BY_ID['cinema-reception-flourish'],
@@ -72,7 +72,7 @@ export function CinemaShowcaseSection() {
         <SectionHeading
           eyebrow="Cinematic Film"
           title="STORIES IN MOTION & SOUND."
-          subtitle="An editorial preview of our cinema aesthetic — warm backlit silhouettes, natural rhythm, and colour-graded motion storytelling."
+          subtitle="An editorial preview of our cinema aesthetic - warm backlit silhouettes, natural rhythm, and colour-graded motion storytelling."
         />
 
         <EditorialReveal>
