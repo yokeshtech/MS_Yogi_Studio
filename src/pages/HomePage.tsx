@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { SEOHead } from '../components/SEOHead';
 import { HeroSection } from '../components/sections/HeroSection';
 import { PortfolioIntroSection } from '../components/sections/PortfolioIntroSection';
 import { FeaturedServicesSection } from '../components/sections/FeaturedServicesSection';
@@ -8,9 +9,10 @@ import { SignatureMomentsSection } from '../components/sections/SignatureMoments
 import { GallerySection } from '../components/sections/GallerySection';
 import { AboutSection } from '../components/sections/AboutSection';
 import { TestimonialsSection } from '../components/sections/TestimonialsSection';
+import { FaqSection } from '../components/sections/FaqSection';
 import { ContactSection } from '../components/sections/ContactSection';
 import { MEDIA_ASSETS, MEDIA_BY_ID } from '../data/mediaConfig';
-import { STUDIO_INFO } from '../data/studioData';
+import { HOME_SEO } from '../data/seoConfig';
 
 const HOME_FIRST_THREE_IDS = [
   'wedding-temple-hands',
@@ -29,10 +31,6 @@ export function HomePage() {
   const location = useLocation();
 
   useEffect(() => {
-    document.title = `${STUDIO_INFO.fullName} — Luxury Photography & Cinematography Portfolio`;
-  }, []);
-
-  useEffect(() => {
     if (location.hash) {
       const id = location.hash.replace('#', '');
       const timer = window.setTimeout(() => {
@@ -45,6 +43,7 @@ export function HomePage() {
 
   return (
     <main>
+      <SEOHead meta={HOME_SEO} />
       <HeroSection />
       <PortfolioIntroSection />
       <FeaturedServicesSection />
@@ -53,6 +52,7 @@ export function HomePage() {
       <GallerySection items={HOME_GALLERY_ITEMS} initialVisibleCount={3} />
       <AboutSection />
       <TestimonialsSection />
+      <FaqSection />
       <ContactSection />
     </main>
   );

@@ -117,6 +117,15 @@ export function Footer() {
               <li>
                 <button
                   type="button"
+                  onClick={() => goToSection('faq')}
+                  className="hover:text-[var(--text-primary)] transition-colors cursor-pointer"
+                >
+                  FAQ
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
                   onClick={() => goToSection('contact')}
                   className="hover:text-[var(--text-primary)] transition-colors cursor-pointer"
                 >

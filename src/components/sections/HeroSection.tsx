@@ -82,6 +82,7 @@ export function HeroSection() {
           src={primaryHero.src}
           alt={primaryHero.alt}
           loading="eager"
+          fetchPriority="high"
           decoding="sync"
           style={{ objectPosition: '50% 24%' }}
           className="w-full h-full object-cover opacity-55"

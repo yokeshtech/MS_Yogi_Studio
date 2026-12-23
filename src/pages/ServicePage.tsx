@@ -1,9 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, Check, Expand } from 'lucide-react';
 import { MEDIA_BY_ID, type ServiceSlug } from '../data/mediaConfig';
-import { SERVICE_BY_SLUG, STUDIO_INFO } from '../data/studioData';
+import { buildServiceSchema, getServiceSeo } from '../data/seoConfig';
+import { SERVICE_BY_SLUG } from '../data/studioData';
 import { useEnquiryModal } from '../context/EnquiryModalContext';
+import { SEOHead } from '../components/SEOHead';
 import { EditorialReveal, SectionHeading, Tilt3D } from '../components/MotionPrimitives';
 import { LazyImage } from '../components/LazyImage';
 import { Lightbox } from '../components/Lightbox';
@@ -14,10 +16,16 @@ export function ServicePage() {
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const { openEnquiry } = useEnquiryModal();
 
+  const serviceMeta = useMemo(
+    () => (service ? getServiceSeo(service.slug) : null),
+    [service]
+  );
+  const serviceJsonLd = useMemo(
+    () => (service ? buildServiceSchema(service.slug) : null),
+    [service]
+  );
+
   useEffect(() => {
-    if (service) {
-      document.title = `${service.name} Photography | ${STUDIO_INFO.fullName}`;
-    }
     setLightboxIdx(null);
   }, [service]);
 
@@ -53,6 +61,8 @@ export function ServicePage() {
 
   return (
     <main className="bg-[var(--bg-primary)] theme-surface">
+      {serviceMeta && <SEOHead meta={serviceMeta} jsonLd={serviceJsonLd} />}
+
       {/* 1. Compact Service Hero */}
       <section className="relative min-h-[56svh] bg-[#0B0A09] text-[#F4EFE6] flex items-end pt-28 pb-12 overflow-hidden">
         <div className="pointer-events-none absolute inset-0">
@@ -61,6 +71,7 @@ export function ServicePage() {
               src={heroMedia.src}
               alt={heroMedia.alt}
               loading="eager"
+              fetchPriority="high"
               decoding="sync"
               style={{ objectPosition: service.heroObjectPosition ?? heroMedia.objectPosition }}
               className={`w-full h-full object-cover opacity-50 sm:opacity-65 lg:opacity-80 ${service.heroImgClassName ?? ''}`}
@@ -73,13 +84,26 @@ export function ServicePage() {
         </div>
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 w-full space-y-5">
-          <Link
-            to="/"
-            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-[#E4C388] hover:text-[#FFF8EB] transition-colors"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Back to Studio</span>
-          </Link>
+          <nav aria-label="Breadcrumb" className="text-[11px] uppercase tracking-[0.22em] text-[#CFC5B4]">
+            <ol className="flex flex-wrap items-center gap-2">
+              <li>
+                <Link to="/" className="inline-flex items-center gap-1.5 hover:text-[#EBD2A8] transition-colors">
+                  <ArrowLeft className="w-3.5 h-3.5" />
+                  <span>Home</span>
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li>
+                <Link to="/portfolio" className="hover:text-[#EBD2A8] transition-colors">
+                  Portfolio
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li className="text-[#E4C388]" aria-current="page">
+                {service.name}
+              </li>
+            </ol>
+          </nav>
 
           <span className="block text-[11px] uppercase tracking-[0.3em] brand-gold-text">
             {service.heroEyebrow}
@@ -251,6 +275,29 @@ export function ServicePage() {
               </button>
             </div>
           </div>
+
+          {service.relatedSlugs.length > 0 && (
+            <div className="mt-12 pt-8 border-t border-[var(--border-subtle)] text-center space-y-4">
+              <span className="text-[11px] uppercase tracking-[0.26em] text-[var(--text-muted)] block">
+                Explore Related Services
+              </span>
+              <div className="flex flex-wrap items-center justify-center gap-3">
+                {service.relatedSlugs.map((relSlug) => {
+                  const related = SERVICE_BY_SLUG[relSlug];
+                  return (
+                    <Link
+                      key={relSlug}
+                      to={`/services/${relSlug}`}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 border border-[var(--border-subtle)] text-[11px] uppercase tracking-[0.2em] text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--accent-text)] transition-colors"
+                    >
+                      <span>{related.index} · {related.name}</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

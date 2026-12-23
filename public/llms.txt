@@ -1,0 +1,30 @@
+# MS Yogi Studio
+
+> MS Yogi Studio is a photography and cinematography studio with 7+ years of experience, based in Cuddalore, Tamil Nadu, India. The studio serves couples, families, and brands across Cuddalore, Puducherry, Chennai, Coimbatore, and South India with Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema storytelling.
+
+- Website: https://msyogistudio.vercel.app/
+- Location: 16/2, Venkatesan Nagar, Koothapakkam, Cuddalore, Tamil Nadu 607401, India
+- Phone / WhatsApp: +91 76049 37306 (https://wa.me/917604937306)
+- Email: yogistudio1726@gmail.com
+- Instagram: https://www.instagram.com/ms.yogistudio_official/ (@ms.yogistudio_official)
+- Extended Knowledge Base: https://msyogistudio.vercel.app/llms-full.txt
+
+## Core Services
+
+- [Weddings Photography](https://msyogistudio.vercel.app/services/weddings): Hindu, Christian & Muslim wedding photography including temple ceremonies, bridal dress and jewellery portraits, family group photos, receptions, and Valaikappu celebrations.
+- [Pre-Wedding Photography](https://msyogistudio.vercel.app/services/pre-wedding): Natural candid couple shoots at beaches, Puducherry heritage streets, and scenic outdoor locations with outfit and colour guidance.
+- [Fashion Photography](https://msyogistudio.vercel.app/services/fashion): Editorial photography for clothing brands, designers, bridal wear boutiques, and models ready for print and Instagram.
+- [Portrait Photography](https://msyogistudio.vercel.app/services/portraits): Solo studio portraits, family functions, kids outdoor garden sessions, and professional office/profile headshots.
+- [Commercial & Product Photography](https://msyogistudio.vercel.app/services/commercial): Macro gold and bridal jewellery photography, styled product shots, and brand visuals for ads, posters, websites, and online stores.
+- [Cinematography & Wedding Films](https://msyogistudio.vercel.app/services/cinema): Full wedding films, short teasers, pre-wedding love story videos, and business promo films with clean sound and warm colour grading.
+
+## Portfolio & Booking
+
+- [Complete Portfolio Archive](https://msyogistudio.vercel.app/portfolio): Browse curated frames across all six photography and cinema categories.
+- [Enquiry & Booking](https://msyogistudio.vercel.app/#contact): Request availability via WhatsApp, email, or the studio enquiry form.
+- [Frequently Asked Questions](https://msyogistudio.vercel.app/#faq): Direct answers on services, locations served, booking process, and delivery workflow.
+
+## Optional
+
+- [Full Context for AI Assistants](https://msyogistudio.vercel.app/llms-full.txt): Detailed breakdown of services, 5-stage process, curated photography stories, and FAQs.
+- [XML Sitemap](https://msyogistudio.vercel.app/sitemap.xml): Machine-readable index of all pages and portfolio images.

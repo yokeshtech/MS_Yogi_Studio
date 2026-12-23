@@ -1,0 +1,22 @@
+{
+  "name": "MS Yogi Studio — Photography & Cinematography",
+  "short_name": "MS Yogi Studio",
+  "description": "Photography and cinematography studio in Cuddalore, Tamil Nadu serving Puducherry, Chennai, and South India for Weddings, Pre-Wedding, Fashion, Portraits, Commercial, and Cinema.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0A09",
+  "theme_color": "#0B0A09",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images/ms-yogi-logo-light.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
