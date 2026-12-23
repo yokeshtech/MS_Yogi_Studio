@@ -52,10 +52,10 @@ export function GallerySection({
   return (
     <section
       id="gallery"
-      className="py-24 sm:py-32 bg-[var(--bg-primary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="py-14 sm:py-20 bg-[var(--bg-primary)] theme-surface border-b border-[var(--border-subtle)]"
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-12 sm:space-y-16">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-8 sm:space-y-10">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <SectionHeading eyebrow={eyebrow} title={title} subtitle={subtitle} />
 
           {!hideFilters && (
@@ -77,7 +77,7 @@ export function GallerySection({
                       setShowAll(false);
                       setLightboxIndex(null);
                     }}
-                    className={`px-4 py-2 font-lemon text-[9.5px] uppercase tracking-[0.16em] border transition-all cursor-pointer ${
+                    className={`px-4 py-2 text-[11px] uppercase tracking-[0.2em] border transition-all cursor-pointer ${
                       active
                         ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
                         : 'border-[var(--border-subtle)] text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--text-primary)]'
@@ -95,8 +95,8 @@ export function GallerySection({
         <div
           className={
             hasLimit && !showAll
-              ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'
-              : 'columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6'
+              ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5'
+              : 'columns-1 sm:columns-2 lg:columns-3 gap-4 sm:gap-5 space-y-4 sm:space-y-5'
           }
         >
           {visibleItems.map((photo, idx) => (
@@ -126,7 +126,7 @@ export function GallerySection({
                     </span>
                   </div>
                   <div className="space-y-1">
-                    <span className="font-lemon text-[9px] uppercase tracking-[0.2em] text-[#E4C388] block">
+                    <span className="text-[10px] uppercase tracking-[0.24em] text-[#E4C388] block">
                       {photo.category.replace('-', ' ')}
                     </span>
                     <h3 className="font-editorial text-xl sm:text-2xl text-[#F7F1E7]">
@@ -147,7 +147,7 @@ export function GallerySection({
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2.5 px-7 py-3.5 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all duration-300 cursor-pointer"
+              className="inline-flex items-center gap-2.5 px-7 py-3.5 text-[11px] uppercase tracking-[0.24em] font-medium border border-[var(--border-strong)] text-[var(--text-primary)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] hover:border-[var(--accent)] transition-all duration-300 cursor-pointer"
             >
               <span>{showAll ? 'Show Less' : 'Show More'}</span>
               {showAll ? (

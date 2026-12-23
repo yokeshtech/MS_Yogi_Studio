@@ -12,12 +12,12 @@ export function PortfolioPage() {
   return (
     <main className="bg-[var(--bg-primary)] theme-surface">
       {/* Portfolio Header Banner */}
-      <section className="relative overflow-hidden pt-32 sm:pt-40 pb-14 bg-[#0B0A09] text-[#F4EFE6] border-b border-white/10">
+      <section className="relative overflow-hidden pt-24 sm:pt-28 pb-10 bg-[#0B0A09] text-[#F4EFE6] border-b border-white/10">
         {/* Background Couple Photograph */}
         <div className="pointer-events-none absolute inset-0">
           <div className="relative w-full h-full lg:w-[62%] lg:ml-auto">
             <img
-              src="/images/portfolio-header-couple.jpg"
+              src="/images/portfolio-header-couple.webp"
               alt=""
               aria-hidden="true"
               loading="eager"
@@ -34,11 +34,11 @@ export function PortfolioPage() {
           <div className="absolute inset-0 ambient-light-hero" />
         </div>
 
-        <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-6">
-          <span className="font-lemon text-[10px] uppercase tracking-[0.24em] brand-gold-text block">
+        <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-4 sm:space-y-5">
+          <span className="text-[11px] uppercase tracking-[0.3em] brand-gold-text block">
             {STUDIO_INFO.fullName} · Complete Archive
           </span>
-          <h1 className="font-lemon text-3xl sm:text-5xl lg:text-[3.5rem] leading-[1.14] tracking-[0.04em] font-medium brand-ivory-text max-w-4xl">
+          <h1 className="font-editorial text-4xl sm:text-6xl lg:text-[4.6rem] leading-[1.04] brand-ivory-text max-w-4xl">
             EVERY FRAME HAS A STORY.
           </h1>
           <p className="text-sm sm:text-base text-[#E3DACB] max-w-2xl font-light leading-relaxed">
@@ -51,7 +51,7 @@ export function PortfolioPage() {
               <Link
                 key={s.slug}
                 to={`/services/${s.slug}`}
-                className="inline-flex items-center gap-2 px-4 py-2 border border-white/20 bg-[#0B0A09]/45 backdrop-blur-[2px] font-lemon text-[9.5px] uppercase tracking-[0.16em] text-[#F7F1E7] hover:border-[#D4B17A] hover:text-[#EBD2A8] transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 border border-white/20 bg-[#0B0A09]/45 backdrop-blur-[2px] text-[11px] uppercase tracking-[0.2em] text-[#F7F1E7] hover:border-[#D4B17A] hover:text-[#EBD2A8] transition-colors"
               >
                 <span>{s.index} · {s.name}</span>
                 <ArrowUpRight className="w-3 h-3" />

@@ -8,7 +8,7 @@ function ServiceExploreLink({ slug, label = 'Explore Gallery' }: { slug: string;
   return (
     <Link
       to={`/services/${slug}`}
-      className="group inline-flex items-center gap-3 pt-2 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium text-[var(--text-primary)] hover:text-[var(--accent-text)] transition-colors"
+      className="group inline-flex items-center gap-3 pt-2 text-[11px] uppercase tracking-[0.24em] font-medium text-[var(--text-primary)] hover:text-[var(--accent-text)] transition-colors"
     >
       <span className="border-b border-[var(--border-strong)] pb-1 group-hover:border-[var(--accent)] transition-colors">
         {label}
@@ -22,17 +22,17 @@ function ServiceExploreLink({ slug, label = 'Explore Gallery' }: { slug: string;
 
 function ServiceHeaderBlock({ service }: { service: ServiceDetail }) {
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <div className="flex items-center gap-3">
         <span className="font-editorial italic text-2xl sm:text-3xl text-gold-metallic pr-1">
           {service.index}
         </span>
         <span className="h-[1px] w-8 bg-[var(--border-strong)]" aria-hidden="true" />
-        <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)]">
+        <span className="text-[11px] uppercase tracking-[0.28em] text-[var(--text-muted)]">
           Our Service
         </span>
       </div>
-      <h3 className="font-lemon text-3xl sm:text-[2.45rem] lg:text-[2.85rem] leading-[1.12] font-medium uppercase tracking-[0.05em] text-heading-premium">
+      <h3 className="font-editorial text-4xl sm:text-5xl lg:text-[3.6rem] leading-[1.04] font-normal uppercase tracking-wide text-heading-premium">
         {service.name}
       </h3>
       <p className="text-base sm:text-lg leading-relaxed text-[var(--text-secondary)] font-light max-w-lg">
@@ -52,13 +52,13 @@ export function FeaturedServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="relative overflow-hidden py-14 sm:py-20 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-[680px] ambient-light-right"
       />
-      <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-24 sm:space-y-32">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-14 sm:space-y-20">
         <SectionHeading
           eyebrow="Featured Photography"
           title="DISCOVER OUR WORLD THROUGH OUR SERVICES."
@@ -67,7 +67,7 @@ export function FeaturedServicesSection() {
 
         {/* 01 — WEDDINGS: Asymmetric Dual Portrait Overlap */}
         <EditorialReveal>
-          <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 relative">
               <div className="grid grid-cols-12 gap-4 sm:gap-6 items-end">
                 <div className="col-span-8">
@@ -82,7 +82,7 @@ export function FeaturedServicesSection() {
                     />
                   </Tilt3D>
                 </div>
-                <div className="col-span-4 pb-6 sm:pb-10">
+                <div className="col-span-4 pb-4 sm:pb-8">
                   <Tilt3D maxTilt={5}>
                     <LazyImage
                       src={weddings.secondaryImage.src}
@@ -104,12 +104,12 @@ export function FeaturedServicesSection() {
 
         {/* 02 — PRE-WEDDING: Reversed Split with Full-Height Coastal & Heritage Pair */}
         <EditorialReveal>
-          <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-5 order-2 lg:order-1">
               <ServiceHeaderBlock service={preWedding} />
             </div>
             <div className="lg:col-span-7 order-1 lg:order-2 grid grid-cols-12 gap-4 sm:gap-6 items-start">
-              <div className="col-span-5 pt-8 sm:pt-14">
+              <div className="col-span-5 pt-6 sm:pt-10">
                 <Tilt3D maxTilt={5}>
                   <LazyImage
                     src={preWedding.secondaryImage.src}
@@ -139,30 +139,28 @@ export function FeaturedServicesSection() {
 
         {/* 03 — FASHION: Street Editorial Plate */}
         <EditorialReveal>
-          <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <div className="lg:col-span-6">
+          <article className="flex flex-col lg:flex-row lg:items-center lg:justify-center gap-8 lg:gap-16">
+            <div className="lg:max-w-lg w-full">
               <ServiceHeaderBlock service={fashion} />
             </div>
-            <div className="lg:col-span-6">
-              <div className="max-w-md mx-auto lg:ml-auto lg:mr-0">
-                <Tilt3D maxTilt={4.5}>
-                  <LazyImage
-                    src={fashion.primaryImage.src}
-                    alt={fashion.primaryImage.alt}
-                    width={fashion.primaryImage.width}
-                    height={fashion.primaryImage.height}
-                    objectPosition={fashion.primaryImage.objectPosition}
-                    className="aspect-[2/3] shadow-[var(--card-shadow)]"
-                  />
-                </Tilt3D>
-              </div>
+            <div className="w-full max-w-[380px] sm:max-w-[400px] lg:max-w-[420px] mx-auto lg:mx-0 shrink-0">
+              <Tilt3D maxTilt={4.5}>
+                <LazyImage
+                  src={fashion.primaryImage.src}
+                  alt={fashion.primaryImage.alt}
+                  width={fashion.primaryImage.width}
+                  height={fashion.primaryImage.height}
+                  objectPosition={fashion.primaryImage.objectPosition}
+                  className="aspect-[4/5] w-full shadow-[var(--card-shadow)]"
+                />
+              </Tilt3D>
             </div>
           </article>
         </EditorialReveal>
 
         {/* 04 — PORTRAITS: Chiaroscuro Moon Silhouette + Jasmine Glow */}
         <EditorialReveal>
-          <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-6">
               <Tilt3D maxTilt={4.5}>
                 <LazyImage
@@ -175,7 +173,7 @@ export function FeaturedServicesSection() {
                 />
               </Tilt3D>
             </div>
-            <div className="lg:col-span-6 space-y-10">
+            <div className="lg:col-span-6 space-y-6 sm:space-y-8">
               <ServiceHeaderBlock service={portraits} />
               <div className="w-2/3 sm:w-1/2 ml-auto">
                 <Tilt3D maxTilt={5}>
@@ -195,20 +193,20 @@ export function FeaturedServicesSection() {
 
         {/* 05 — COMMERCIAL: The Royal Collection Fine Ear-Piece Luxury Monograph Layout */}
         <EditorialReveal>
-          <article className="relative overflow-hidden bg-[var(--bg-primary)] border border-[var(--border-subtle)] p-6 sm:p-10 lg:p-14 grid lg:grid-cols-12 gap-10 items-center">
+          <article className="relative overflow-hidden bg-[var(--bg-primary)] border border-[var(--border-subtle)] p-6 sm:p-8 lg:p-10 grid lg:grid-cols-12 gap-8 items-center">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 ambient-light-right"
             />
             <div className="relative z-10 lg:col-span-5 order-2 lg:order-1">
               <ServiceHeaderBlock service={commercial} />
-              <div className="mt-8 pt-6 border-t border-[var(--border-subtle)] grid grid-cols-2 gap-4 text-xs text-[var(--text-muted)] tracking-[0.08em]">
+              <div className="mt-6 pt-5 border-t border-[var(--border-subtle)] grid grid-cols-2 gap-4 text-xs text-[var(--text-muted)] uppercase tracking-[0.18em]">
                 <div>
-                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] block text-[var(--accent-text)] mb-1">Subject</span>
+                  <span className="block text-[var(--accent-text)] mb-1">Subject</span>
                   <span>The Royal Collection · Jhumka</span>
                 </div>
                 <div>
-                  <span className="font-lemon text-[9.5px] uppercase tracking-[0.2em] block text-[var(--accent-text)] mb-1">Discipline</span>
+                  <span className="block text-[var(--accent-text)] mb-1">Discipline</span>
                   <span>Luxury Macro &amp; Botanical Set</span>
                 </div>
               </div>
@@ -230,7 +228,7 @@ export function FeaturedServicesSection() {
 
         {/* 06 — CINEMA: Golden Hour & Grand Ballroom Motion Frames */}
         <EditorialReveal>
-          <article className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <article className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 grid grid-cols-12 gap-4 sm:gap-6 items-center">
               <div className="col-span-7">
                 <Tilt3D maxTilt={4.5}>

@@ -54,37 +54,42 @@ export function ServicePage() {
   return (
     <main className="bg-[var(--bg-primary)] theme-surface">
       {/* 1. Compact Service Hero */}
-      <section className="relative min-h-[60svh] bg-[#0B0A09] text-[#F4EFE6] flex items-end pt-32 pb-14 overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src={heroMedia.src}
-            alt={heroMedia.alt}
-            loading="eager"
-            style={{ objectPosition: service.heroObjectPosition ?? heroMedia.objectPosition }}
-            className={`w-full h-full object-cover opacity-50 ${service.heroImgClassName ?? ''}`}
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0B0A09] via-[#0B0A09]/60 to-black/40" />
+      <section className="relative min-h-[56svh] bg-[#0B0A09] text-[#F4EFE6] flex items-end pt-28 pb-12 overflow-hidden">
+        <div className="pointer-events-none absolute inset-0">
+          <div className="relative w-full h-full lg:w-[52%] lg:ml-auto overflow-hidden">
+            <img
+              src={heroMedia.src}
+              alt={heroMedia.alt}
+              loading="eager"
+              decoding="sync"
+              style={{ objectPosition: service.heroObjectPosition ?? heroMedia.objectPosition }}
+              className={`w-full h-full object-cover opacity-50 sm:opacity-65 lg:opacity-80 ${service.heroImgClassName ?? ''}`}
+            />
+            <div className="hidden lg:block absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-[#0B0A09] via-[#0B0A09]/70 to-transparent" />
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B0A09]/92 via-[#0B0A09]/68 to-[#0B0A09]/25 lg:from-[#0B0A09] lg:via-[#0B0A09]/40 lg:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B0A09] via-transparent to-[#0B0A09]/60" />
           <div className="absolute inset-0 ambient-light-hero" />
         </div>
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 w-full space-y-5">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 font-lemon text-[10px] uppercase tracking-[0.2em] text-[#E4C388] hover:text-[#FFF8EB] transition-colors"
+            className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-[#E4C388] hover:text-[#FFF8EB] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Studio</span>
           </Link>
 
-          <span className="block font-lemon text-[10px] uppercase tracking-[0.24em] brand-gold-text">
+          <span className="block text-[11px] uppercase tracking-[0.3em] brand-gold-text">
             {service.heroEyebrow}
           </span>
 
-          <h1 className="font-lemon text-3xl sm:text-5xl lg:text-[3.65rem] leading-[1.1] font-medium uppercase tracking-[0.06em] brand-ivory-text">
+          <h1 className="font-editorial text-5xl sm:text-6xl lg:text-[4.8rem] leading-[1.02] font-normal uppercase tracking-wide brand-ivory-text">
             {service.name}
           </h1>
 
-          <p className="font-editorial italic text-xl sm:text-2xl lg:text-[1.85rem] brand-gold-text font-light pr-1">
+          <p className="font-editorial italic text-xl sm:text-2xl brand-gold-text font-light pr-1">
             {service.heroHeadline}
           </p>
 
@@ -95,7 +100,7 @@ export function ServicePage() {
       </section>
 
       {/* 2. Photography Philosophy & Highlights */}
-      <section className="py-16 sm:py-20 border-b border-[var(--border-subtle)] bg-[var(--bg-secondary)] theme-surface">
+      <section className="py-12 sm:py-14 border-b border-[var(--border-subtle)] bg-[var(--bg-secondary)] theme-surface">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 grid lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-5">
             <SectionHeading
@@ -112,7 +117,7 @@ export function ServicePage() {
           <div className="lg:col-span-5">
             <EditorialReveal delay={0.15}>
               <div className="border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-8 space-y-4">
-                <span className="font-lemon text-[10px] uppercase tracking-[0.22em] text-gold-metallic block">
+                <span className="text-[11px] uppercase tracking-[0.26em] text-gold-metallic block">
                   What We Craft
                 </span>
                 <ul className="space-y-3">
@@ -133,8 +138,8 @@ export function ServicePage() {
       </section>
 
       {/* 3. Curated Gallery (single deduplicated showcase) */}
-      <section className="py-16 sm:py-20 border-b border-[var(--border-subtle)] bg-[var(--bg-primary)] theme-surface">
-        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-10">
+      <section className="py-12 sm:py-14 border-b border-[var(--border-subtle)] bg-[var(--bg-primary)] theme-surface">
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-8">
           <SectionHeading
             eyebrow={`${service.name} Gallery`}
             title="CURATED FRAMES & DETAILS."
@@ -226,7 +231,7 @@ export function ServicePage() {
       </section>
 
       {/* 4. Enquiry CTA */}
-      <section className="py-16 sm:py-20 bg-[var(--bg-primary)] theme-surface">
+      <section className="py-12 sm:py-14 bg-[var(--bg-primary)] theme-surface">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
           <div className="text-center max-w-2xl mx-auto space-y-5">
             <h2 className="font-editorial text-3xl sm:text-4xl text-heading-premium leading-tight">
@@ -239,7 +244,7 @@ export function ServicePage() {
               <button
                 type="button"
                 onClick={openEnquiry}
-                className="inline-flex items-center gap-3 px-8 py-4 font-lemon text-[10px] uppercase tracking-[0.2em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-3 px-8 py-4 text-[11px] uppercase tracking-[0.24em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
               >
                 <span>Begin Your Story</span>
                 <ArrowUpRight className="w-4 h-4" />

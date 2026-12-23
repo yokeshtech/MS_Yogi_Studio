@@ -274,7 +274,7 @@ export const MEDIA_ASSETS: MediaAsset[] = [
   },
   {
     id: 'fashion-temple-black-silk',
-    src: '/images/client/fashion-temple-black-silk.jpg',
+    src: '/images/client/fashion-temple-black-silk.webp',
     alt: 'Woman in a black and red silk saree standing at a temple',
     title: 'Black & Red Silk Look',
     caption: 'Classic black and red silk saree photo taken in a peaceful temple courtyard.',

@@ -168,7 +168,7 @@ export function DatePickerField({
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
-            <span className="font-lemon text-[10px] uppercase tracking-[0.16em] font-medium text-heading-premium">
+            <span className="text-xs uppercase tracking-[0.18em] font-medium text-heading-premium">
               {MONTHS[viewDate.getMonth()]} {viewDate.getFullYear()}
             </span>
             <button
@@ -185,7 +185,7 @@ export function DatePickerField({
             {WEEKDAYS.map((day) => (
               <div
                 key={day}
-                className="text-center font-lemon text-[8.5px] uppercase tracking-[0.12em] text-[var(--text-muted)] py-1"
+                className="text-center text-[10px] uppercase tracking-[0.14em] text-[var(--text-muted)] py-1"
               >
                 {day}
               </div>
@@ -223,7 +223,7 @@ export function DatePickerField({
             <button
               type="button"
               onClick={() => handleSelectDay(new Date())}
-              className="font-lemon text-[9.5px] uppercase tracking-[0.14em] text-[var(--accent-text)] hover:text-[var(--accent-hover)] transition-colors cursor-pointer"
+              className="text-[11px] uppercase tracking-[0.16em] text-[var(--accent-text)] hover:text-[var(--accent-hover)] transition-colors cursor-pointer"
             >
               Today
             </button>
@@ -233,7 +233,7 @@ export function DatePickerField({
                 onChange('');
                 setCalendarOpen(false);
               }}
-              className="font-lemon text-[9.5px] uppercase tracking-[0.14em] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
+              className="text-[11px] uppercase tracking-[0.16em] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
             >
               Clear
             </button>

@@ -48,7 +48,7 @@ export const SERVICES: ServiceDetail[] = [
     philosophyBody:
       'A wedding is full of sweet moments — holding hands, a mother’s happy smile, and laughing with family. We quietly take natural photos so you can keep these memories forever.',
     highlights: [
-      'Hindu, Temple, Christian & Muslim Weddings',
+      'Hindu, Christian & Muslim Weddings',
       'Bride Dress & Jewellery Photos',
       'Happy Family & Group Photos',
       'Clean & Natural Photo Editing',
@@ -56,6 +56,14 @@ export const SERVICES: ServiceDetail[] = [
     primaryImage: MEDIA_BY_ID['wedding-kanjeevaram-bride'],
     secondaryImage: MEDIA_BY_ID['wedding-temple-hands'],
     fullWidthImage: MEDIA_BY_ID['wedding-temple-garlands'],
+    heroImage: {
+      ...MEDIA_BY_ID['wedding-kanjeevaram-bride'],
+      src: '/images/client/wedding-kanjeevaram-bride-hero.webp',
+      width: 640,
+      height: 890,
+      objectPosition: '50% 5%',
+    },
+    heroObjectPosition: '50% 5%',
     galleryIds: [
       'wedding-kanjeevaram-bride',
       'wedding-temple-hands',
@@ -123,8 +131,7 @@ export const SERVICES: ServiceDetail[] = [
     primaryImage: MEDIA_BY_ID['fashion-evening-editorial'],
     secondaryImage: MEDIA_BY_ID['fashion-temple-black-silk'],
     fullWidthImage: MEDIA_BY_ID['fashion-gold-silk-portrait'],
-    heroObjectPosition: '50% 28%',
-    heroImgClassName: 'scale-[1.16] origin-right',
+    heroObjectPosition: '50% 24%',
     galleryIds: [
       'fashion-evening-editorial',
       'fashion-gold-silk-portrait',
@@ -529,7 +536,7 @@ export const SIGNATURE_MOMENTS: SignatureMomentItem[] = [
     label: 'Family Moments',
     image: {
       id: 'portrait-family-moments',
-      src: '/images/client/portrait-family-moments.jpg?v=2',
+      src: '/images/client/portrait-family-moments.webp?v=2',
       alt: 'Studio portrait of a smiling South Indian family of four in coordinated white and blue attire against a deep burgundy drape',
       title: 'Family Moments',
       caption: 'Warm studio family portraiture celebrating togetherness across generations against a rich burgundy backdrop.',

@@ -53,15 +53,37 @@ export function Navbar() {
   }, [mobileMenuOpen]);
 
   const handleSectionLink = (sectionId: string) => {
+    document.body.style.overflow = '';
     setMobileMenuOpen(false);
     if (location.pathname === '/') {
       const target = document.getElementById(sectionId);
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        window.requestAnimationFrame(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
         return;
       }
     }
     navigate(`/#${sectionId}`);
+  };
+
+  const handleRouteLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    path: string
+  ) => {
+    document.body.style.overflow = '';
+    setServicesOpen(false);
+    setMobileMenuOpen(false);
+    if (location.pathname === path) {
+      e.preventDefault();
+      if (location.hash) {
+        navigate(path, { replace: true });
+      }
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+      setScrolled(false);
+    }
   };
 
   const handleEnquireClick = () => {
@@ -71,81 +93,56 @@ export function Navbar() {
 
   const isServiceRoute = location.pathname.startsWith('/services/');
   const headerSurface = scrolled
-    ? 'bg-[var(--bg-primary)]/92 backdrop-blur-md border-b border-[var(--border-subtle)] py-3.5'
+    ? theme === 'light'
+      ? 'bg-[#0F2E26]/94 backdrop-blur-md border-b border-[#DFD3BE]/18 py-3.5'
+      : 'bg-[var(--bg-primary)]/92 backdrop-blur-md border-b border-[var(--border-subtle)] py-3.5'
     : 'bg-gradient-to-b from-black/55 via-black/25 to-transparent py-5';
 
-  // Over dark hero images when unscrolled, enforce warm ivory text for readability in both themes
-  const navTextClass = scrolled
-    ? 'text-[var(--text-primary)]'
-    : 'text-[#F4EFE6]';
-
-  const navMutedClass = scrolled
-    ? 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
-    : 'text-[#F4EFE6]/85 hover:text-[#F4EFE6]';
-
-  const useLightLogo = scrolled && theme === 'light';
+  // Keep navbar & logo locked to warm ivory and gold across themes, scroll states, and routes
+  const navTextClass = 'text-[#F4EFE6]';
+  const navMutedClass = 'text-[#F4EFE6]/85 hover:text-[#F4EFE6]';
 
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${headerSurface}`}
+        className={`nav-dark-surface fixed top-0 inset-x-0 z-50 transition-all duration-500 ${headerSurface}`}
       >
         <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between gap-4">
-          {/* LEFT: Studio Logo */}
+          {/* LEFT: Studio Logo (constant color across themes & navigation) */}
           <Link
             to="/"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            onClick={(e) => handleRouteLinkClick(e, '/')}
             className={`group flex items-center gap-3 sm:gap-3.5 shrink-0 focus:outline-none ${navTextClass}`}
             aria-label={`${STUDIO_INFO.fullName} Home`}
           >
             <img
-              src={useLightLogo ? '/images/ms-yogi-logo-light.png' : '/images/ms-yogi-logo-dark.png'}
+              src="/images/ms-yogi-logo-dark.webp"
               alt="MS Yogi Studio"
               width={617}
               height={320}
               loading="eager"
               decoding="sync"
-              className={`h-10 sm:h-12 w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.03] ${
-                scrolled ? '' : 'drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]'
-              }`}
+              className="h-10 sm:h-12 w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-[1.03] drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
             />
             <span
               aria-hidden="true"
-              className={`h-8 sm:h-9 w-[1px] shrink-0 transition-colors ${
-                scrolled ? 'bg-[var(--border-strong)]' : 'bg-[#C8A97E]/45'
-              }`}
+              className="h-8 sm:h-9 w-[1px] shrink-0 bg-[#C8A97E]/45"
             />
             <span className="flex flex-col items-center justify-center gap-1 leading-none whitespace-nowrap">
-              <span
-                className={`font-luxury-mark text-[1.05rem] sm:text-[1.3rem] font-semibold uppercase tracking-[0.2em] pl-[0.2em] transition-all duration-300 group-hover:tracking-[0.22em] group-hover:pl-[0.22em] ${
-                  useLightLogo
-                    ? 'brand-gold-text-light'
-                    : 'brand-gold-text drop-shadow-[0_1px_10px_rgba(200,169,126,0.22)]'
-                }`}
-              >
+              <span className="font-luxury-mark text-[1.05rem] sm:text-[1.3rem] font-semibold uppercase tracking-[0.2em] pl-[0.2em] transition-all duration-300 group-hover:tracking-[0.22em] group-hover:pl-[0.22em] brand-gold-text drop-shadow-[0_1px_10px_rgba(200,169,126,0.22)]">
                 {STUDIO_INFO.name}
               </span>
               <span className="hidden sm:flex w-full items-center gap-2">
                 <span
                   aria-hidden="true"
-                  className={`h-[1px] flex-1 transition-all duration-300 group-hover:opacity-100 ${
-                    useLightLogo ? 'bg-[#0F2E26]/45' : 'bg-[#C8A97E]/65 opacity-80'
-                  }`}
+                  className="h-[1px] flex-1 transition-all duration-300 group-hover:opacity-100 bg-[#C8A97E]/65 opacity-80"
                 />
-                <span
-                  className={`font-lemon text-[8px] font-medium uppercase tracking-[0.42em] pl-[0.42em] transition-colors ${
-                    useLightLogo
-                      ? 'text-[#735020] group-hover:text-[#0F2E26]'
-                      : 'text-[#E7CA96] group-hover:text-[#FFF8EB]'
-                  }`}
-                >
+                <span className="text-[8.5px] font-medium uppercase tracking-[0.46em] pl-[0.46em] transition-colors text-[#E7CA96] group-hover:text-[#FFF8EB]">
                   Studio
                 </span>
                 <span
                   aria-hidden="true"
-                  className={`h-[1px] flex-1 transition-all duration-300 group-hover:opacity-100 ${
-                    useLightLogo ? 'bg-[#0F2E26]/45' : 'bg-[#C8A97E]/65 opacity-80'
-                  }`}
+                  className="h-[1px] flex-1 transition-all duration-300 group-hover:opacity-100 bg-[#C8A97E]/65 opacity-80"
                 />
               </span>
             </span>
@@ -158,8 +155,9 @@ export function Navbar() {
           >
             <Link
               to="/"
+              onClick={(e) => handleRouteLinkClick(e, '/')}
               data-active={location.pathname === '/' && !location.hash}
-              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors ${navMutedClass}`}
+              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors ${navMutedClass}`}
             >
               Home
             </Link>
@@ -177,7 +175,7 @@ export function Navbar() {
                 aria-haspopup="true"
                 onClick={() => setServicesOpen((o) => !o)}
                 data-active={isServiceRoute}
-                className={`editorial-underline flex items-center gap-1.5 font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+                className={`editorial-underline flex items-center gap-1.5 text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
               >
                 <span>Services</span>
                 <ChevronDown
@@ -198,7 +196,7 @@ export function Navbar() {
                   >
                     <div className="bg-[var(--bg-elevated)] border border-[var(--border-subtle)] shadow-[var(--card-shadow)] p-3">
                       <div className="px-3 py-1.5 border-b border-[var(--border-subtle)] mb-1.5">
-                        <span className="font-lemon text-[9.5px] uppercase tracking-[0.22em] text-[var(--accent-text)]">
+                        <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--accent-text)]">
                           Our Services
                         </span>
                       </div>
@@ -209,7 +207,7 @@ export function Navbar() {
                             <li key={service.slug}>
                               <Link
                                 to={`/services/${service.slug}`}
-                                className={`flex items-center justify-between px-3 py-2.5 font-lemon text-[10px] tracking-[0.14em] uppercase transition-colors ${
+                                className={`flex items-center justify-between px-3 py-2.5 text-xs tracking-[0.12em] uppercase transition-colors ${
                                   active
                                     ? 'bg-[var(--bg-gallery)] text-[var(--accent-text)]'
                                     : 'text-[var(--text-primary)] hover:bg-[var(--bg-secondary)] hover:text-[var(--accent-text)]'
@@ -235,8 +233,9 @@ export function Navbar() {
 
             <Link
               to="/portfolio"
+              onClick={(e) => handleRouteLinkClick(e, '/portfolio')}
               data-active={location.pathname === '/portfolio'}
-              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors ${navMutedClass}`}
+              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors ${navMutedClass}`}
             >
               Portfolio
             </Link>
@@ -244,7 +243,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => handleSectionLink('about')}
-              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
             >
               About Us
             </button>
@@ -252,7 +251,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => handleSectionLink('contact')}
-              className={`editorial-underline font-lemon text-[10px] uppercase tracking-[0.19em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
+              className={`editorial-underline text-[11px] uppercase tracking-[0.22em] font-medium transition-colors cursor-pointer ${navMutedClass}`}
             >
               Contact
             </button>
@@ -264,11 +263,7 @@ export function Navbar() {
               type="button"
               onClick={toggleTheme}
               aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
-              className={`relative w-10 h-10 flex items-center justify-center border transition-colors cursor-pointer ${
-                scrolled
-                  ? 'border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--accent)]'
-                  : 'border-white/25 text-[#F4EFE6] hover:border-[var(--accent)]'
-              }`}
+              className="relative w-10 h-10 flex items-center justify-center border border-white/25 text-[#F4EFE6] hover:border-[var(--accent)] transition-colors cursor-pointer"
             >
               <AnimatePresence mode="wait" initial={false}>
                 {theme === 'dark' ? (
@@ -289,7 +284,7 @@ export function Navbar() {
                     exit={{ rotate: -45, opacity: 0, scale: 0.7 }}
                     transition={{ duration: 0.25 }}
                   >
-                    <Moon className="w-4 h-4" />
+                    <Moon className="w-4 h-4 text-[var(--accent)]" />
                   </motion.span>
                 )}
               </AnimatePresence>
@@ -298,7 +293,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={handleEnquireClick}
-              className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 font-lemon text-[10px] uppercase tracking-[0.18em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-[11px] uppercase tracking-[0.22em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)] hover:bg-[var(--accent-hover)] transition-colors cursor-pointer"
             >
               <span>Enquire Now</span>
             </button>
@@ -308,11 +303,7 @@ export function Navbar() {
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
-              className={`lg:hidden w-10 h-10 flex items-center justify-center border cursor-pointer ${
-                scrolled
-                  ? 'border-[var(--border-subtle)] text-[var(--text-primary)]'
-                  : 'border-white/25 text-[#F4EFE6]'
-              }`}
+              className="lg:hidden w-10 h-10 flex items-center justify-center border border-white/25 text-[#F4EFE6] cursor-pointer"
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -334,7 +325,7 @@ export function Navbar() {
               <div className="space-y-6">
                 <Link
                   to="/"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleRouteLinkClick(e, '/')}
                   className="block font-editorial text-3xl tracking-wide border-b border-[var(--border-subtle)] pb-4"
                 >
                   Home
@@ -368,7 +359,7 @@ export function Navbar() {
                               key={s.slug}
                               to={`/services/${s.slug}`}
                               onClick={() => setMobileMenuOpen(false)}
-                              className="flex items-center justify-between py-2 font-lemon text-[11px] uppercase tracking-[0.16em] text-[var(--text-secondary)] hover:text-[var(--accent-text)]"
+                              className="flex items-center justify-between py-2 text-sm uppercase tracking-[0.18em] text-[var(--text-secondary)] hover:text-[var(--accent-text)]"
                             >
                               <span>
                                 <span className="font-editorial italic text-[var(--accent)] mr-3">
@@ -387,7 +378,7 @@ export function Navbar() {
 
                 <Link
                   to="/portfolio"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleRouteLinkClick(e, '/portfolio')}
                   className="block font-editorial text-3xl tracking-wide border-b border-[var(--border-subtle)] pb-4"
                 >
                   Portfolio
@@ -414,7 +405,7 @@ export function Navbar() {
                 <button
                   type="button"
                   onClick={handleEnquireClick}
-                  className="w-full py-3.5 font-lemon text-[11px] uppercase tracking-[0.2em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)]"
+                  className="w-full py-3.5 text-xs uppercase tracking-[0.24em] font-medium bg-[var(--accent)] text-[var(--accent-contrast)]"
                 >
                   Enquire Now
                 </button>

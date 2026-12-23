@@ -16,9 +16,9 @@ export function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="py-14 sm:py-20 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-14">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-8 sm:space-y-10">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
           <SectionHeading
             eyebrow="Client Reflections"
@@ -46,7 +46,7 @@ export function TestimonialsSection() {
         </div>
 
         <EditorialReveal>
-          <div className="relative overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-12 lg:p-14">
+          <div className="relative overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-primary)] p-6 sm:p-8 lg:p-10">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 ambient-light-right"
@@ -59,7 +59,7 @@ export function TestimonialsSection() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+                className="grid lg:grid-cols-12 gap-6 lg:gap-10 items-center"
               >
                 <div className="lg:col-span-4">
                   <LazyImage
@@ -72,13 +72,13 @@ export function TestimonialsSection() {
                   />
                 </div>
 
-                <div className="lg:col-span-8 space-y-6">
+                <div className="lg:col-span-8 space-y-4 sm:space-y-5">
                   <div className="flex flex-wrap items-center gap-3">
                     <Quote className="w-6 h-6 text-[var(--accent-text)]" />
-                    <span className="font-lemon text-[10px] uppercase tracking-[0.22em] text-gold-metallic">
+                    <span className="text-[11px] uppercase tracking-[0.26em] text-gold-metallic">
                       {current.service}
                     </span>
-                    <span className="font-lemon text-[9px] uppercase tracking-[0.16em] px-2.5 py-1 border border-[var(--border-subtle)] text-[var(--text-muted)]">
+                    <span className="text-[10px] uppercase tracking-[0.2em] px-2.5 py-1 border border-[var(--border-subtle)] text-[var(--text-muted)]">
                       {current.statusLabel}
                     </span>
                   </div>
@@ -88,10 +88,10 @@ export function TestimonialsSection() {
                   </blockquote>
 
                   <div className="pt-4 border-t border-[var(--border-subtle)] flex items-center justify-between">
-                    <span className="font-lemon text-[10px] uppercase tracking-[0.2em] text-[var(--text-secondary)]">
+                    <span className="text-xs uppercase tracking-[0.22em] text-[var(--text-secondary)]">
                       {current.clientLabel}
                     </span>
-                    <span className="font-lemon text-[10px] text-[var(--accent-text)] tabular-nums">
+                    <span className="text-xs text-[var(--accent-text)] tabular-nums">
                       0{index + 1} / 0{TESTIMONIAL_SLOTS.length}
                     </span>
                   </div>

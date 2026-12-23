@@ -65,7 +65,7 @@ export function HeroSection() {
       ref={heroRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative min-h-[100svh] bg-[#0B0A09] text-[#F4EFE6] overflow-hidden flex items-end pt-24 pb-10 sm:pb-14"
+      className="relative min-h-[96svh] bg-[#0B0A09] text-[#F4EFE6] overflow-hidden flex items-end pt-20 pb-7 sm:pb-10"
     >
       {/* Background Atmospheric Layer */}
       <motion.div
@@ -98,9 +98,9 @@ export function HeroSection() {
 
       {/* Main Content + 3D Layered Editorial Plates */}
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-end">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-8 items-end">
           {/* Left Editorial Typography */}
-          <div className="lg:col-span-7 space-y-6 sm:space-y-8">
+          <div className="lg:col-span-7 space-y-5 sm:space-y-6">
             <motion.div
               initial={prefersReducedMotion ? false : { opacity: 0.92, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -131,7 +131,7 @@ export function HeroSection() {
               initial={prefersReducedMotion ? false : { opacity: 0.92, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="text-sm sm:text-base lg:text-[1.08rem] text-[#E3DACB] max-w-xl leading-relaxed font-light"
+              className="font-hero-body text-sm sm:text-base lg:text-[1.08rem] text-[#E3DACB] max-w-xl leading-relaxed font-light"
             >
               Where modern Indian elegance meets heartfelt storytelling — turning unforgettable
               Weddings, dreamy Pre-Weddings, bold Fashion, soulful Portraits, striking Commercial
@@ -176,7 +176,7 @@ export function HeroSection() {
                   ? undefined
                   : { y: scrollDepth }
               }
-              className="perspective-1200 relative h-[440px] lg:h-[520px] flex items-center justify-end"
+              className="perspective-1200 relative h-[400px] lg:h-[460px] flex items-center justify-end"
             >
               {/* Mid Layer: Bridal Kanjeevaram Plate */}
               <motion.div
@@ -229,7 +229,7 @@ export function HeroSection() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="mt-12 sm:mt-14 flex items-center justify-between border-t border-white/15 pt-5 font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[#CFC5B4]">
+        <div className="mt-8 sm:mt-10 flex items-center justify-between border-t border-white/15 pt-4 font-lemon text-[9.5px] uppercase tracking-[0.2em] text-[#CFC5B4]">
           <a
             href="#portfolio-intro"
             className="inline-flex items-center gap-2.5 hover:text-[#EBD2A8] transition-colors"

@@ -12,9 +12,9 @@ export function SignatureMomentsSection() {
   return (
     <section
       id="signature-style"
-      className="py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="py-14 sm:py-20 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-16 sm:space-y-20">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-10 sm:space-y-12">
         <SectionHeading
           eyebrow="Our Signature Style"
           title="THE MOMENTS THAT MAKE EVERY FRAME SPECIAL."
@@ -46,7 +46,7 @@ export function SignatureMomentsSection() {
                 </Tilt3D>
                 <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 bg-gradient-to-t from-black/85 via-black/35 to-transparent flex items-end justify-between">
                   <div>
-                    <span className="font-lemon text-[9px] uppercase tracking-[0.2em] text-[#E4C388] block mb-1">
+                    <span className="text-[10px] uppercase tracking-[0.24em] text-[#E4C388] block mb-0.5">
                       Signature Moment
                     </span>
                     <span className="font-editorial text-xl sm:text-2xl text-[#F7F1E7]">

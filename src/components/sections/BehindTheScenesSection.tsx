@@ -6,9 +6,9 @@ export function BehindTheScenesSection() {
   return (
     <section
       id="behind-the-scenes"
-      className="py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="py-14 sm:py-20 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-16 sm:space-y-24">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 space-y-10 sm:space-y-14">
         <SectionHeading
           eyebrow="Behind The Scenes"
           title="BEHIND EVERY BEAUTIFUL PHOTOGRAPH IS A TEAM THAT TRULY CARES."
@@ -23,7 +23,7 @@ export function BehindTheScenesSection() {
             className="hidden md:block absolute left-1/2 top-4 bottom-4 w-[1px] -translate-x-1/2 bg-gradient-to-b from-transparent via-[var(--border-strong)] to-transparent"
           />
 
-          <div className="space-y-12 sm:space-y-16">
+          <div className="space-y-8 sm:space-y-10">
             {BTS_STAGES.map((stage, idx) => {
               const isEven = idx % 2 === 0;
               return (
@@ -32,7 +32,7 @@ export function BehindTheScenesSection() {
                     {/* Center Node Marker */}
                     <div
                       aria-hidden="true"
-                      className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-10 h-10 items-center justify-center bg-[var(--bg-secondary)] border border-[var(--accent)] text-xs font-lemon text-[var(--accent-text)] z-10"
+                      className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 items-center justify-center bg-[var(--bg-secondary)] border border-[var(--accent)] text-2xl leading-none font-editorial italic text-[var(--accent-text)] z-10"
                     >
                       {stage.step}
                     </div>
@@ -45,10 +45,10 @@ export function BehindTheScenesSection() {
                           : 'md:text-left md:pl-8 md:col-start-8 md:order-2'
                       }`}
                     >
-                      <span className="md:hidden font-lemon text-lg text-[var(--accent-text)] block">
+                      <span className="md:hidden font-editorial italic text-2xl text-[var(--accent-text)] block">
                         {stage.step}
                       </span>
-                      <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-gold-metallic block">
+                      <span className="text-[11px] uppercase tracking-[0.28em] text-gold-metallic block">
                         Stage {stage.step}
                       </span>
                       <h3 className="font-editorial text-3xl sm:text-4xl tracking-wide text-heading-premium">

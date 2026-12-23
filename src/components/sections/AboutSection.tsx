@@ -10,10 +10,10 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="py-24 sm:py-32 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
+      className="py-14 sm:py-20 bg-[var(--bg-secondary)] theme-surface border-b border-[var(--border-subtle)]"
     >
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Editorial Split-Screen Photography */}
           <div className="lg:col-span-6 relative">
             <EditorialReveal>
@@ -47,13 +47,13 @@ export function AboutSection() {
           </div>
 
           {/* Right Philosophy & Creative Vision */}
-          <div className="lg:col-span-6 space-y-8">
+          <div className="lg:col-span-6 space-y-5 sm:space-y-6">
             <SectionHeading
               eyebrow="About Our Studio"
               title="MORE THAN PHOTOGRAPHERS. WE ARE STORYTELLERS."
             />
 
-            <EditorialReveal delay={0.1} className="space-y-5 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)] font-light">
+            <EditorialReveal delay={0.1} className="space-y-3.5 text-sm sm:text-base leading-relaxed text-[var(--text-secondary)] font-light">
               <p>
                 {STUDIO_INFO.fullName} is a photography and video studio with 7+ years of
                 experience. We work with patience, care, and respect to capture real smiles and
@@ -67,9 +67,9 @@ export function AboutSection() {
             </EditorialReveal>
 
             <EditorialReveal delay={0.18}>
-              <div className="grid sm:grid-cols-2 gap-6 pt-6 border-t border-[var(--border-subtle)]">
+              <div className="grid sm:grid-cols-2 gap-6 pt-5 border-t border-[var(--border-subtle)]">
                 <div className="space-y-2">
-                  <h3 className="font-lemon text-[10px] uppercase tracking-[0.2em] text-gold-metallic font-medium">
+                  <h3 className="text-[11px] uppercase tracking-[0.24em] text-gold-metallic font-medium">
                     Photography Philosophy
                   </h3>
                   <p className="text-sm text-[var(--text-secondary)] font-light leading-relaxed">
@@ -78,7 +78,7 @@ export function AboutSection() {
                   </p>
                 </div>
                 <div className="space-y-2">
-                  <h3 className="font-lemon text-[10px] uppercase tracking-[0.2em] text-gold-metallic font-medium">
+                  <h3 className="text-[11px] uppercase tracking-[0.24em] text-gold-metallic font-medium">
                     Creative Approach
                   </h3>
                   <p className="text-sm text-[var(--text-secondary)] font-light leading-relaxed">

@@ -11,6 +11,8 @@ import { ThemeProvider } from './context/ThemeContext';
 import { EnquiryModalProvider } from './context/EnquiryModalContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { FloatingInstagram } from './components/FloatingInstagram';
+import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { HomePage } from './pages/HomePage';
 
 const ServicePage = lazy(() =>
@@ -33,7 +35,7 @@ function ScrollToTop() {
 function PageLoader() {
   return (
     <div className="min-h-[60vh] flex items-center justify-center bg-[var(--bg-primary)]">
-      <span className="font-lemon text-[10px] uppercase tracking-[0.24em] text-gold-metallic">
+      <span className="text-[11px] uppercase tracking-[0.28em] text-gold-metallic">
         Loading Frame…
       </span>
     </div>
@@ -75,6 +77,10 @@ export default function App() {
                 <AnimatedRoutes />
               </div>
               <Footer />
+              <div className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-[35] flex flex-col items-end gap-3 pointer-events-none">
+                <FloatingInstagram />
+                <FloatingWhatsApp />
+              </div>
             </div>
           </BrowserRouter>
         </EnquiryModalProvider>
